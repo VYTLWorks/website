@@ -1,33 +1,33 @@
-## Des métamatériaux dissipatifs pour protéger les batteries
+## Des métamatériaux dissipatifs révolutionnaires pour la protection des batteries de BEV
 
-MetaSafe™ est une nouvelle classe de métamatériaux dissipatifs pour des pièces structurelles légères offrant un haut niveau de sécurité dans les boîtiers des véhicules électriques à batterie. Les structures de crash traditionnelles sacrifient la rigidité à l’absorption d’énergie. Notre architecture de métamatériau obtient les deux, grâce à une déformation séquentielle contrôlée.
+Notre technologie introduit une nouvelle classe de métamatériaux dissipatifs conçus pour des composants structurels légers et très sûrs dans les boîtiers de batteries des véhicules électriques (BEV). Contrairement aux structures de crash traditionnelles, qui sacrifient par nature la rigidité à l’absorption d’énergie, notre architecture de métamatériau obtient les deux grâce à une déformation séquentielle contrôlée.
 
-## Ce qu’il apporte
+## Principaux avantages
 
-### Moins de poids
+### Réduction de poids significative
 
-Des pièces plus légères sans rien céder sur la performance en crash, pour plus d’autonomie et une empreinte CO₂ réduite.
+Sans compromis sur les performances en crash, pour une autonomie accrue et une empreinte CO₂ réduite.
 
-### Une absorption d’énergie ajustable
+### Absorption d’énergie élevée et ajustable
 
-Une structure compacte offre une protection élevée dans peu d’espace.
+Un format compact offre une protection supérieure dans un espace minimal.
 
-### Une fabrication industrielle
+### Compatibilité industrielle
 
-Il se fabrique avec les procédés que l’industrie utilise déjà :
+Compatible avec les procédés de fabrication industriels :
 
 - Emboutissage
 - Assemblage
 - Extrusion
 - Fabrication additive
 
-### Une intégration sans surcoût
+### Intégration sans surcoût
 
-Il s’intègre aux conceptions existantes de boîtiers de batterie sans hausse de prix.
+S’intègre parfaitement aux boîtiers de batteries existants, sans surcoût.
 
-### Le choix du matériau
+### Liberté de matériau
 
-Il fonctionne avec plusieurs systèmes de matériaux :
+Compatible avec plusieurs systèmes de matériaux :
 
 - Acier
 - Aluminium
@@ -37,17 +37,13 @@ Il fonctionne avec plusieurs systèmes de matériaux :
 ## Caractéristiques techniques
 
 - **100 fois plus rigide** que les matériaux conventionnels
-- **20 fois plus dissipatif** que la protection actuelle des batteries
-- **30 à 60 % plus léger** que les absorbeurs de chocs traditionnels
-- **Une déformation séquentielle contrôlée**, pour des performances prévisibles
-- **Un plateau de force reproductible** pendant un impact
+- **20 fois plus dissipatif** que les solutions actuelles de protection des batteries
+- **30 à 60 % de poids en moins** que les absorbeurs de chocs traditionnels
+- **Déformation séquentielle contrôlée** pour des performances prévisibles
+- **Plateau de force reproductible** lors d’un impact
 
 ## Validation commerciale
 
-Notre objectif est de vérifier l’adéquation entre le problème et notre solution avec des fournisseurs de rang 1 de boîtiers de batterie et les équipes d’ingénierie des constructeurs automobiles, de chiffrer les gains de poids et de coût atteignables, et d’identifier les voies de fabrication les plus viables pour la production en grande série.
+Notre objectif est de valider l’adéquation entre le problème et la solution avec des fournisseurs de rang 1 de boîtiers de batteries et les équipes d’ingénierie des constructeurs, de quantifier les gains de poids et de coût atteignables, et d’identifier les voies de fabrication les plus viables pour une production à grande échelle.
 
-Le résultat montrera si la technologie est un moyen commercialement viable d’alléger la prochaine génération de plateformes de véhicules électriques.
-
-## Prêt pour l’industrie
-
-MetaSafe™ est conçu dès le départ pour de vraies applications automobiles : il passe à l’échelle, maîtrise les coûts et fonctionne avec l’infrastructure de production qui existe aujourd’hui.
+Le résultat déterminera si la technologie peut devenir une solution d’allègement commercialement viable pour les plateformes BEV de prochaine génération.

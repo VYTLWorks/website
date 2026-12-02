@@ -34,38 +34,38 @@ export const de: MessageSchema = {
 	pages: {
 		technology: {
 			heading: 'Die Metamaterial-Technologie MetaSafe™',
-			lead: 'Ein Metamaterial, das hohe Steifigkeit mit hoher Dissipationsfähigkeit verbindet.',
+			lead: 'Unsere Technologie steht für einen Paradigmenwechsel bei Schutzmaterialien: Sie vereint Eigenschaften in bisher unerreichten Kombinationen, die zuvor unmöglich zu verwirklichen waren.',
 		},
 		product: {
-			heading: 'MetaSafe™ für Batteriegehäuse',
-			lead: 'Dissipative Metamaterialien für leichte Strukturbauteile mit hohem Sicherheitsniveau in den Batteriegehäusen von Elektrofahrzeugen.',
+			heading: 'MetaSafe™-Technologie',
+			lead: 'Die MetaSafe™-Technologie ist von Grund auf für reale Anwendungen im Automobil entwickelt, mit Fokus auf Skalierbarkeit, Kosteneffizienz und Kompatibilität mit der bestehenden Fertigungsinfrastruktur.',
 		},
 		about: {
 			heading: 'Über VYTL Works',
-			lead: 'Warum wir die VYTL Works BV gegründet haben, was wir entwickeln und was uns leitet.',
+			lead: 'Unser Ziel ist es, technisch gestaltete Sicherheit zugänglich, zuverlässig und bereit für reale Bedingungen zu machen.',
 		},
 		team: {
 			heading: 'Unser Team',
-			lead: 'Unser Team vereint Fachwissen aus Materialwissenschaft, Ingenieurwesen und Innovation, um Schutzlösungen zu entwickeln.',
+			lead: 'Unser engagiertes Team bündelt Fachwissen in Werkstoffwissenschaft, Ingenieurwesen und Innovation, um Schutzlösungen auf dem neuesten Stand der Technik zu liefern.',
 		},
 		blog: {
-			heading: 'Neues von VYTL Works',
-			lead: 'Die neuesten Entwicklungen, Erfolge und Meilensteine der VYTL Works BV.',
+			heading: 'Aktuelle Neuigkeiten',
+			lead: 'Bleiben Sie auf dem Laufenden über die neuesten Entwicklungen, Erfolge und Meilensteine von VYTL Works BV, während wir die Schutztechnologie revolutionieren.',
 		},
 	},
 	team: {
 		portraitAlt: 'Porträt von {name}',
 		members: {
 			bernard: {
-				role: 'Mitgründer und CEO',
-				bio: 'Führt die VYTL Works BV auf dem Weg, Metamaterialien aus dem Labor in die Praxis zu bringen.',
+				role: 'Mitgründer & CEO',
+				bio: 'Leitet die Vision von VYTL Works BV, Metamaterialien aus dem Labor in die reale Welt zu bringen.',
 				background:
-					'Mehr als 30 Jahre Industrieerfahrung in der Automobil-, Schiffbau- und Elektrobranche.',
+					'Mehr als 30 Jahre Industrieerfahrung in den Branchen Automobil, Schifffahrt und Elektrotechnik',
 			},
 			corentin: {
-				role: 'Mitgründer und Chief Scientific Officer',
-				bio: 'Leitet die Forschung und Entwicklung dissipativer mechanischer Metamaterialien.',
-				background: 'Associate Professor an der Universität Amsterdam.',
+				role: 'Mitgründer & CSO',
+				bio: 'Leitet die wissenschaftliche Forschung und Entwicklung zu dissipativen mechanischen Metamaterialien.',
+				background: 'Associate Professor, Universität Amsterdam',
 			},
 			spyros: {
 				role: 'Maschinenbauingenieur',

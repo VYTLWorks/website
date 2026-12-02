@@ -1,36 +1,34 @@
-## Was ein Stoßabsorber leisten muss
+## Revolutionäre Technologie zur Stoßdämpfung
 
-Stoßabsorption schützt Gegenstände, Bauwerke und Menschen vor den Schäden eines plötzlichen Aufpralls. Ein ideales stoßabsorbierendes Material kollabiert schrittweise und mit konstanter Verzögerung, sodass es so viel vom Aufprall aufnimmt wie möglich. Zugleich ist es steif und fest genug, um Last zu tragen.
+Stoßdämpfung ist eine entscheidende Funktion, die Gegenstände, Strukturen oder Lebewesen vor den schädlichen Folgen plötzlicher Stöße schützt. Ein ideales stoßdämpfendes Material zeichnet sich bei solchen Ereignissen durch ein außergewöhnliches Energieabsorptionsvermögen aus. Es sollte Eigenschaften wie ein progressives Kollabieren bei konstanter Verzögerung besitzen, das die Aufprallkräfte maximal absorbiert. Zugleich sollte es eine hohe Steifigkeit und Festigkeit aufweisen, um als tragende Struktur zu dienen.
 
-## Bisher steif oder dissipativ
+## Traditionelle Zielkonflikte überwinden
 
-Die Strukturen, die die Automobilindustrie heute einsetzt, etwa Crashboxen oder bogenbasierte Strukturen, sind entweder steif oder dissipativ, nicht beides. **MetaSafe™** ist beides. Es ist durch das Patent WO2025061777A1 geschützt, wurde im NWO-TTW-Projekt 17883 gemeinsam mit der Universität Amsterdam und Tata Steel entwickelt und in Nature veröffentlicht.
+Strukturen, die traditionell in der Automobilindustrie eingesetzt werden, etwa Crashboxen oder bogenbasierte Strukturen, sind entweder steif oder dissipativ, aber nicht beides. Unsere Technologie, **MetaSafe™** (Patent WO2025061777A1, entwickelt im NWO-TTW-Projekt 17883 in Zusammenarbeit mit der Universität Amsterdam und Tata Steel und kürzlich in Nature vorgestellt), verbindet hohe Steifigkeit mit hoher Dissipationsfähigkeit.
 
-Das Metamaterial ist **100-mal steifer** und bis zu **20-mal dissipativer** als die Lösungen, die Batterien heute schützen.
+Das Metamaterial ist **100-mal steifer** und bis zu **20-mal dissipativer** als aktuelle Lösungen zur Abschirmung von Batterien.
 
-![Drei Abbildungen: das Rohr aus Metamaterial, das Rohr, das unter einem Stoß nacheinander einknickt, und ein Diagramm der spezifischen Energieabsorption über der relativen Dichte](/assets/figures/dissipative-metamaterials-figure.png 'Abbildung 1. (a) Unsere dissipativen Metamaterialien. Herkömmliche Strukturen und Metamaterialien müssen zwischen Steifigkeit und Dissipation abwägen. Unsere nutzen eine besondere Form des elastoplastischen Knickens und knicken daher in einer kontrollierten Abfolge ein, wenn sie gestaucht oder getroffen werden (b). (c) Dadurch absorbieren sie, bezogen auf ihr Gewicht, um Größenordnungen mehr Energie als jede herkömmliche Struktur.')
+![Drei Abbildungen: das Rohr aus Metamaterial, das Rohr, das unter einem Stoß nacheinander einknickt, und ein Diagramm der spezifischen Energieabsorption über der relativen Dichte](/assets/figures/dissipative-metamaterials-figure.png 'Abbildung 1: (a) Unsere dissipativen Metamaterialien. Im Gegensatz zu herkömmlichen Strukturen und Metamaterialien, bei denen ein inhärenter Zielkonflikt zwischen Steifigkeit und Dissipation besteht, nutzen unsere dissipativen Metamaterialien eine besondere Form des elastoplastischen Knickens, durch die sie bei Stauchung oder Stößen in einer kontrollierten Abfolge knicken (b). (c) Dadurch weisen sie ein außergewöhnlich hohes Verhältnis von Dissipation zu Gewicht auf, das alle herkömmlichen Strukturen um Größenordnungen übertrifft.')
 
 ## So funktioniert es
 
-Unsere patentierte **Metamaterial-Architektur mit Fließknicken** verbindet geometrisches Knicken kontrolliert mit der Plastizität des Werkstoffs. Bei der Verformung hält sie ein stabiles, reproduzierbares Kraftplateau. Jede Lage des Metamaterials ist so ausgelegt, dass sie genau dann knickt, wenn ihr Werkstoff zu fließen beginnt. Das ergibt:
+Die patentierte **Metamaterial-Architektur mit Fließknicken** nutzt ein kontrolliertes Zusammenspiel von geometrischem Knicken und Plastizität des Werkstoffs und erzeugt bei der Verformung ein stabiles, reproduzierbares Kraftplateau. Jede Lage des Metamaterials ist so ausgelegt, dass sie genau zu Beginn des Fließens knickt. Das ermöglicht:
 
 - **Vorhersagbare, schrittweise Energiedissipation**
 - **Einen deutlich kürzeren Deformationsweg** als bei herkömmlichen Crashboxen
 - **30 bis 60 % weniger Bauteilgewicht** bei gleicher oder besserer Crashperformance
-- **Mehr Reichweite** für batterieelektrische Fahrzeuge und einen kleineren CO₂-Fußabdruck
+- **Mehr Reichweite für batterieelektrische Fahrzeuge und einen geringeren CO₂-Fußabdruck**
 
-## In industriellem Maßstab gefertigt
+## Wirtschaftliche Tragfähigkeit
 
-In dieser Machbarkeitsstudie werden wir diese dissipativen Metamaterialien als wirtschaftlich tragfähige Lösung für eine neue Generation von Batteriegehäusen etablieren. Nanogedruckte Metamaterialien erreichen eine ähnliche Leistung, unsere lassen sich jedoch in großen Stückzahlen herstellen und eignen sich damit für die Automobilbranche.
+In dieser Machbarkeitsstudie wollen wir diese dissipativen Metamaterialien als wirtschaftlich tragfähige Lösung für eine neue Generation von Batteriegehäusen etablieren. Anders als nanogedruckte Metamaterialien mit ähnlicher Leistung lassen sich unsere Metamaterialien in großem Maßstab herstellen und eignen sich damit für die Automobilindustrie.
 
-## Über das Auto hinaus
+## Anwendungen jenseits der Automobilindustrie
 
-Dieselben Metamaterialien können auch anderen Branchen dienen:
+Über den Bereich der Elektrofahrzeuge hinaus bietet diese neue Generation dissipativer Metamaterialien Anwendungsmöglichkeiten in:
 
 - **Luft- und Raumfahrt**: leichter struktureller Schutz
-- **Verteidigung**: aufprallfeste Systeme
-- **Persönliche Schutzausrüstung**: Helme, Körperschutz und Sportprotektoren
-- **Erdbebenschutz**: sicherere Gebäude und Infrastruktur
-- **Industrie**: überall dort, wo leichte, leistungsstarke Stoßabsorption zählt
-
-Diese Eigenschaften waren bisher nicht in einem einzigen Material vereint.
+- **Verteidigung**: stoßfeste Systeme
+- **Persönliche Schutzausrüstung**: fortschrittliche Helme, Körperschutz und Sportschutz
+- **Erdbebenschutz**: Sicherheit von Gebäuden und Infrastruktur
+- **Industrielle Anwendungen**: überall dort, wo leichte, leistungsstarke Stoßdämpfung entscheidend ist

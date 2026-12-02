@@ -1,33 +1,33 @@
-## Dissipatieve metamaterialen voor batterijbescherming
+## Revolutionaire dissipatieve metamaterialen voor de bescherming van BEV-batterijen
 
-MetaSafe™ is een nieuwe klasse dissipatieve metamaterialen voor lichte structurele onderdelen met een hoog veiligheidsniveau in de behuizingen van batterij-elektrische voertuigen. Traditionele crashconstructies ruilen stijfheid in voor energieabsorptie. Onze metamateriaalarchitectuur bereikt allebei, door gecontroleerde, opeenvolgende vervorming.
+Onze technologie introduceert een nieuwe klasse dissipatieve metamaterialen, ontworpen voor lichte, zeer veilige constructieve onderdelen in de batterijbehuizingen van elektrische voertuigen (BEV). Anders dan traditionele crashconstructies, die stijfheid onvermijdelijk inruilen voor energieabsorptie, bereikt onze metamateriaalarchitectuur beide, door gecontroleerde, opeenvolgende vervorming.
 
-## Wat het oplevert
+## Belangrijkste voordelen
 
-### Minder gewicht
+### Aanzienlijke gewichtsbesparing
 
-Lichtere onderdelen zonder in te leveren op crashprestaties, voor meer actieradius en een kleinere CO₂-voetafdruk.
+Zonder in te leveren op crashprestaties, voor een grotere actieradius en een kleinere CO₂-voetafdruk.
 
-### Instelbare energieabsorptie
+### Instelbare, hoge energieabsorptie
 
-Een compacte constructie biedt sterke bescherming in weinig ruimte.
+Een compacte vorm biedt superieure bescherming in minimale ruimte.
 
-### Industriële productie
+### Geschikt voor industriële productie
 
-Het wordt gemaakt met de processen die de industrie al gebruikt:
+Werkt met industriële productieroutes:
 
 - Stansen
 - Verbinden
-- Extruderen
-- Additive manufacturing
+- Extrusie
+- Additieve productie
 
 ### Kostenneutrale integratie
 
-Het past zonder meerprijs in bestaande ontwerpen van batterijbehuizingen.
+Past naadloos in bestaande ontwerpen van batterijbehuizingen, zonder meerkosten.
 
-### Vrije materiaalkeuze
+### Flexibel in materiaal
 
-Het werkt met verschillende materiaalsystemen:
+Geschikt voor meerdere materiaalsystemen:
 
 - Staal
 - Aluminium
@@ -37,17 +37,13 @@ Het werkt met verschillende materiaalsystemen:
 ## Technische specificaties
 
 - **100 keer stijver** dan conventionele materialen
-- **20 keer dissipatiever** dan de huidige batterijbescherming
+- **20 keer meer dissipatief** dan de huidige oplossingen voor batterijbescherming
 - **30 tot 60% lichter** dan traditionele crashboxen
-- **Gecontroleerde, opeenvolgende vervorming**, voor voorspelbare prestaties
-- **Een herhaalbaar krachtplateau** tijdens een inslag
+- **Gecontroleerde, opeenvolgende vervorming** voor voorspelbare prestaties
+- **Herhaalbaar krachtplateau** tijdens een botsing
 
 ## Commerciële validatie
 
-Ons doel is om samen met tier-1-leveranciers van batterijbehuizingen en de engineeringteams van autofabrikanten te toetsen hoe goed onze oplossing bij het probleem past, de haalbare gewichts- en kostenbesparingen in kaart te brengen en de meest haalbare productieroutes voor grootschalige productie te vinden.
+Ons doel is de aansluiting tussen probleem en oplossing te valideren met Tier-1-leveranciers van batterijbehuizingen en de engineeringteams van OEM’s, de haalbare gewichts- en kostenvoordelen te kwantificeren, en de meest haalbare productieroutes voor productie op grote schaal te bepalen.
 
-De uitkomst zal laten zien of de technologie een commercieel haalbare manier is om de volgende generatie platforms voor elektrische voertuigen lichter te maken.
-
-## Klaar voor de industrie
-
-MetaSafe™ is vanaf het begin ontworpen voor echte toepassingen in de auto-industrie: het is schaalbaar, houdt de kosten in de hand en werkt met de productie-infrastructuur die er vandaag is.
+De uitkomst zal bepalen of de technologie kan dienen als commercieel haalbare oplossing om de BEV-platforms van de volgende generatie lichter te maken.

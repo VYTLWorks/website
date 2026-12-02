@@ -32,42 +32,42 @@ export const nl: MessageSchema = {
 	pages: {
 		technology: {
 			heading: 'De metamateriaaltechnologie MetaSafe™',
-			lead: 'Een metamateriaal dat hoge stijfheid combineert met een hoog dissipatievermogen.',
+			lead: 'Onze technologie betekent een paradigmaverschuiving in beschermende materialen, met ongekende combinaties van eigenschappen die voorheen onmogelijk te bereiken waren.',
 		},
 		product: {
-			heading: 'MetaSafe™ voor batterijbehuizingen',
-			lead: 'Dissipatieve metamaterialen voor lichte constructiedelen met een hoog veiligheidsniveau in de batterijbehuizingen van elektrische voertuigen.',
+			heading: 'MetaSafe™-technologie',
+			lead: 'De MetaSafe™-technologie is vanaf de basis ontworpen voor praktische toepassingen in de auto-industrie, met de nadruk op schaalbaarheid, kosteneffectiviteit en aansluiting op de bestaande productie-infrastructuur.',
 		},
 		about: {
 			heading: 'Over VYTL Works',
-			lead: 'Waarom we VYTL Works BV hebben opgericht, wat we bouwen en wat ons drijft.',
+			lead: 'Ons doel is ontworpen veiligheid toegankelijk, betrouwbaar en klaar voor de praktijk te maken.',
 		},
 		team: {
 			heading: 'Ons team',
-			lead: 'Ons team brengt expertise in materiaalkunde, techniek en innovatie samen om beschermingsoplossingen te leveren.',
+			lead: 'Ons toegewijde team brengt expertise samen in materiaalkunde, engineering en innovatie om de modernste beschermingsoplossingen te leveren.',
 		},
 		blog: {
-			heading: 'Nieuws van VYTL Works',
-			lead: 'De nieuwste ontwikkelingen, prestaties en mijlpalen van VYTL Works BV.',
+			heading: 'Laatste nieuws',
+			lead: 'Blijf op de hoogte van de nieuwste ontwikkelingen, prestaties en mijlpalen van VYTL Works BV, terwijl we beschermingstechnologie radicaal vernieuwen.',
 		},
 	},
 	team: {
 		portraitAlt: 'Portret van {name}',
 		members: {
 			bernard: {
-				role: 'Medeoprichter en CEO',
-				bio: 'Leidt VYTL Works BV bij het brengen van metamaterialen van het lab naar de echte wereld.',
+				role: 'Medeoprichter & CEO',
+				bio: 'Leidt de visie van VYTL Works BV om metamaterialen uit het lab naar de echte wereld te brengen.',
 				background:
-					'Meer dan 30 jaar industriële ervaring in de automotive, de maritieme sector en de elektrotechniek.',
+					'Meer dan 30 jaar industriële ervaring in de automotive, maritieme en elektrotechnische sector',
 			},
 			corentin: {
-				role: 'Medeoprichter en Chief Scientific Officer',
-				bio: 'Leidt het wetenschappelijk onderzoek naar en de ontwikkeling van dissipatieve mechanische metamaterialen.',
-				background: 'Universitair hoofddocent aan de Universiteit van Amsterdam.',
+				role: 'Medeoprichter & CSO',
+				bio: 'Leidt het wetenschappelijk onderzoek en de ontwikkeling van dissipatieve mechanische metamaterialen.',
+				background: 'Universitair hoofddocent, Universiteit van Amsterdam',
 			},
 			spyros: {
 				role: 'Werktuigbouwkundig ingenieur',
-				bio: 'Vertaalt de wetenschap van metamaterialen naar mechanische systemen.',
+				bio: 'Zet de wetenschap van metamaterialen om in mechanische systemen.',
 			},
 		},
 		links: {

@@ -1,54 +1,52 @@
-## Where it began
+## The journey begins
 
-MetaSafe™ grew out of a problem that had become urgent in the automotive world. Vehicles got heavier every year, battery electric vehicles above all, because safety requirements kept rising. Engineers had to protect passengers and batteries better while cutting weight, and the usual approach to lightweighting was reaching its limits.
+The MetaSafe™ technology rose out of a challenge that had become increasingly urgent in the automotive world. Vehicles were getting heavier every year, especially battery electric vehicles, because safety requirements kept rising. Engineers were asked to protect passengers and batteries more effectively while also reducing weight, yet the traditional approach to lightweighting was reaching its limits.
 
-For decades the answer had been stronger materials. A stronger component of the same thickness carries more load, which in theory allows a lighter structure. In practice the gains were small. The stiffness of a vehicle structure depends on the thickness of its material, and that thickness cannot shrink without losing rigidity. Strength could rise sharply, but stiffness could not follow, so the geometry set a hard floor on weight.
+For decades the standard response had been to use stronger materials. Increasing strength meant that a component of the same thickness could carry more load, which in theory should have enabled lighter structures. But in practice the benefits were limited. The stiffness of a vehicle structure is governed by the thickness of the material, and that thickness cannot be reduced without compromising rigidity. Strength could increase dramatically, but stiffness could not follow, and so the geometry imposed a hard lower limit on weight.
 
-Ever stronger materials brought problems of their own. Forming became harder, manufacturing became more expensive, and each step in performance was smaller than the last. The industry was pressing against the ceiling of what conventional materials could do.
+At the same time, moving to ever higher strength materials brought its own problems. Forming became more difficult, manufacturing became more expensive and the gains in performance became increasingly incremental. The industry was pushing against the ceiling of what conventional materials could offer.
 
-We wanted a way out of that pattern. Instead of stronger alloys, we asked whether geometry itself could dissipate more energy while the structure stayed stiff and carried load. That question led us to something most materials research tries to avoid: failure.
+We wanted to find a way to break out of this pattern. Instead of relying on stronger alloys, we asked whether geometry itself could be used to dissipate more energy while still remaining stiff and load‑bearing. That question led us to look at something that most materials research tried to avoid: failure.
 
-By embracing plasticity and controlled material failure, we found a behaviour that metamaterial research had overlooked. Rather than preventing failure, we used it as the mechanism. That led to a new material property we call yield buckling. It lets a structure fail in a stable, predictable way: it carries load when it should and dissipates energy when it must. The first time a prototype showed this behaviour, we knew we had found something fundamentally new.
+By embracing plasticity and controlled material failure, we discovered a behaviour that had been overlooked in metamaterial research. Rather than preventing failure, we used it as a functional mechanism. This led to the discovery of a new material property we call yield buckling. It allows a structure to fail in a stable, predictable manner, carrying load when needed and dissipating energy when required. The first time we saw a prototype demonstrate this behaviour, we realised we had found a genuine paradigm shift.
 
-## Why we started a company
+## Why we chose to build a company
 
-The first application was clear. Automotive protection systems had to become lighter without giving up safety, and our metamaterials could do both. They stay stiff in normal use and dissipate energy efficiently in an impact, without exotic alloys or complex assemblies.
+The first applications were clear. Automotive protection systems needed to become lighter without compromising safety, and our metamaterials offered a way to achieve both. They could be designed to remain stiff under normal conditions and then dissipate energy efficiently during impact, all without relying on exotic alloys or complex assemblies.
 
-The further we explored, the more sectors we saw that could benefit. Protective equipment, aerospace and space structures, and even construction materials face the same challenge: they must carry load, resist damage and absorb energy, often in unpredictable conditions. Our metamaterials meet those demands without the usual trade-offs.
+As we explored the technology further, we saw that the same principles could benefit many other sectors. Protective equipment, aerospace and space structures and even construction materials all face similar challenges. They need to carry load, resist damage and absorb energy, often in unpredictable environments. Our metamaterials provide a way to meet these demands without the traditional trade‑offs.
 
-No existing supplier was in a position to bring the technology to market. The work was too new and too interdisciplinary for the established routes of the materials industry. Turning research into something that can be manufactured, certified and deployed at scale needed a dedicated team. We founded VYTL Works to close that gap, and to make advanced safety a property of the material itself.
+It became clear that no existing supplier was positioned to bring this technology to market. The work was too novel and too interdisciplinary to fit within established materials pathways. To turn the research into something manufacturable, certifiable and deployable at scale, a dedicated team was needed. VYTL Works was founded to bridge that gap and to make advanced safety an inherent property of the material itself.
 
 ## What we are building
 
-Our patented **yield-buckling mechanical metamaterial architecture** combines geometric buckling with material plasticity in a controlled way, and holds a stable, repeatable force plateau as it deforms. Each layer of the metamaterial buckles exactly when its material starts to yield. This makes possible:
+Our patented **yield-buckling mechanical metamaterial architecture** exploits a controlled interaction between geometric buckling and material plasticity, producing a stable, repeatable force plateau during deformation. Each metamaterial layer is engineered to buckle precisely at the onset of yielding, enabling:
 
-- **Stiff, load-bearing structures that also absorb a lot of energy**
-- **Lighter parts without less protection**
+- **Stiff, load‑bearing structures that also absorb significant energy**
+- **Lightweighting without compromising protection**
 - **Safer automotive protection systems and battery enclosures**
-- **New uses in protective equipment, aerospace and space structures, and construction**
-- **Less material and simpler manufacturing**
+- **New possibilities for protective equipment, aerospace and space structures and construction applications**
+- **Reduced material usage and simpler manufacturing routes**
 
-Our aim is engineered safety that is accessible, reliable and ready for real conditions.
+## The people behind the work
 
-## The people behind it
-
-Two co-inventors of the technology, both co-authors of the Nature paper that introduced it, founded VYTL Works BV. Bernard brings years of leading industrial product development, taking advanced components from design into production. Corentin led the scientific work that uncovered the behaviour behind yield buckling. Spyros joined to bring hands-on mechanical engineering, turning research into practical solutions. Together, the team combines scientific discovery, industrial experience, engineering and commercial sense to take VYTL Works BV from a breakthrough to products on the market.
+VYTL Works BV is founded by two co‑inventors of the technology and co‑authors of the Nature paper that introduced it. Bernard brings industrial product development leadership from years of developing and industrialising advanced components for real‑world applications, while Corentin led the scientific work that uncovered the fundamental behaviour behind yield buckling. Spyros joined the company to provide hands‑on mechanical engineering expertise, translating breakthrough research into practical engineering solutions. Together, this team combines scientific discovery, industrial experience, hands‑on engineering and commercial acumen to move VYTL Works BV from breakthrough technology to market‑ready solutions.
 
 ## What guides us
 
-MetaSafe™ rests on one principle: keeping people safe. Everything we design, test and build follows from it. Our metamaterials take the force of an impact so that people, structures and critical systems do not have to. That is our motto: we absorb shocks so you don’t have to.
+At the heart of MetaSafe™ is a simple principle: keeping people safe. Everything we design, test and build is shaped by that commitment. Our metamaterials are created to take the force of an impact so that people, structures and critical systems do not have to. It is why our motto is: we absorb shocks so you do not have to.
 
 - **Scientific rigour**: every claim is backed by evidence
 - **Transparency**: performance is clear and measurable
-- **Reliability**: proven by testing
-- **Lightweight solutions**: more efficiency, less environmental impact
+- **Reliability**: proven through testing
+- **Lightweight solutions**: improve efficiency and reduce environmental impact
 - **Sustainable use of materials**
-- **Collaboration**: we help our partners solve their problems
+- **Collaboration**: helping partners solve their challenges
 
-These principles keep our technology both new and practical, always grounded in the real need to protect people and the systems they rely on.
+These principles keep us focused on creating technology that is both innovative and practical, always anchored in the real-world need to protect people and the systems they rely on.
 
-## What comes next
+## Moving forward
 
-MetaSafe™ is moving from research to deployment. We are working with early partners in the automotive sector to build our metamaterials into the next generation of protection systems, to validate their performance at scale and to prepare the commercial launch. At the same time we are exploring protective equipment, aerospace, space and construction, where the same principles can raise performance and safety.
+MetaSafe™ is now progressing from research to deployment. We are working with early partners in the automotive sector to integrate our metamaterials into next‑generation protection systems, validate performance at scale and prepare for commercial rollout. At the same time, we are exploring opportunities in protective equipment, aerospace, space and construction, where the same principles can unlock new levels of performance and safety.
 
-In the long term, we want to change how safety is engineered across industries, and make advanced protection lighter, smarter and more sustainable.
+Our long‑term ambition is to redefine how safety is engineered across industries, making advanced protection lighter, smarter and more sustainable.

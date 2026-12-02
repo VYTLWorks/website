@@ -1,20 +1,20 @@
-## Dissipative metamaterials for battery protection
+## Revolutionary dissipative metamaterials for BEV battery protection
 
-MetaSafe™ is a new class of dissipative metamaterials for light structural parts with a high level of safety, in the enclosures of battery electric vehicles. Traditional crash structures trade stiffness for energy absorption. Our metamaterial architecture achieves both, through controlled sequential deformation.
+Our technology introduces a new class of dissipative metamaterials engineered for lightweight, high‑safety structural components in BEV battery enclosures. Unlike traditional crash structures, which inherently trade stiffness for energy absorption, our metamaterial architecture achieves both through controlled sequential deformation.
 
-## What it brings
+## Key benefits
 
-### Less weight
+### Significant weight reduction
 
-Lighter parts without giving up crash performance, for more driving range and a smaller CO₂ footprint.
+Without compromising crash performance, enabling increased driving range and reduced CO₂ footprint.
 
-### Tunable energy absorption
+### Tuneable, high-energy absorption
 
-A compact structure gives strong protection in little space.
+Compact form factor delivers superior protection in minimal space.
 
-### Industrial manufacturing
+### Manufacturing compatibility
 
-It is made with the routes the industry already uses:
+Works with industrial manufacturing routes:
 
 - Stamping
 - Joining
@@ -23,11 +23,11 @@ It is made with the routes the industry already uses:
 
 ### Cost-neutral integration
 
-It fits into existing battery-box designs without a price premium.
+Seamlessly integrates into existing battery‑box designs without premium costs.
 
-### Your choice of material
+### Material flexibility
 
-It works with several material systems:
+Compatible with multiple material systems:
 
 - Steel
 - Aluminium
@@ -36,18 +36,14 @@ It works with several material systems:
 
 ## Technical specifications
 
-- **100 times stiffer** than conventional materials
-- **20 times more dissipative** than current battery protection
-- **30 to 60% lighter** than traditional crash cans
-- **Controlled sequential deformation**, for predictable performance
-- **A repeatable force plateau** during an impact
+- **100x stiffer** than conventional materials
+- **20x more dissipative** than current battery protection solutions
+- **30-60% weight reduction** compared to traditional crash cans
+- **Controlled sequential deformation** for predictable performance
+- **Repeatable force plateau** during impact events
 
 ## Commercial validation
 
-We are validating the fit between the problem and our solution with Tier-1 battery-enclosure suppliers and the engineering teams of car makers. We are quantifying the weight and cost savings that can be reached, and identifying the most viable manufacturing routes for large-scale production.
+Our aim is to validate the problem–solution fit with Tier‑1 battery‑enclosure suppliers and OEM engineering teams, quantify the achievable weight and cost benefits, and identify the most viable manufacturing pathways for large‑scale production.
 
-The outcome will show whether the technology is a commercially viable way to make the next generation of electric vehicle platforms lighter.
-
-## Ready for industry
-
-MetaSafe™ is designed for real automotive applications from the start: it scales, it keeps costs in check, and it works with the manufacturing infrastructure that exists today.
+The outcome will determine whether the technology can serve as a commercially viable lightweighting solution for next‑generation BEV platforms.

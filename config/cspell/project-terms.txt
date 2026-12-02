@@ -42,6 +42,7 @@ corentin
 spyros
 linkedin
 Crashboxen
+hochsichere
 Crashperformance
 batterieelektrische
 batterieelektrischer
@@ -50,8 +51,10 @@ Deformationsweg
 dissipieren
 dissipiert
 elastoplastischen
+stoßdämpfendes
 Metamaterialforschung
 Nanogedruckte
+nanogedruckte
 Dissipationsfähigkeit
 Dissipatieve
 dissipatieve
@@ -59,9 +62,16 @@ dissipatievermogen
 dissipatiever
 deeptech
 elastoplastische
+elastoplastisch
+lichtgewichtconstructie
+materiaalbezwijken
 energiedissipatie
 gewichts
 metamateriaalarchitectuur
 metamateriaaltechnologie
 Nanogeprinte
+nanogeprinte
+ruimtevaartconstructies
+veelbelovendste
 élastoplastique
+fabricable

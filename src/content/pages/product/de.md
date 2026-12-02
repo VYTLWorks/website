@@ -1,20 +1,20 @@
-## Dissipative Metamaterialien für den Batterieschutz
+## Revolutionäre dissipative Metamaterialien für den Schutz von BEV-Batterien
 
-MetaSafe™ ist eine neue Klasse dissipativer Metamaterialien für leichte Strukturbauteile mit hohem Sicherheitsniveau in den Gehäusen batterieelektrischer Fahrzeuge. Herkömmliche Crashstrukturen erkaufen Energieabsorption mit Steifigkeit. Unsere Metamaterial-Architektur erreicht beides, durch kontrollierte, schrittweise Verformung.
+Unsere Technologie führt eine neue Klasse dissipativer Metamaterialien ein, entwickelt für leichte, hochsichere Strukturbauteile in Batteriegehäusen von Elektrofahrzeugen (BEV). Anders als herkömmliche Crashstrukturen, die zwangsläufig Steifigkeit gegen Energieabsorption eintauschen, erreicht unsere Metamaterial-Architektur beides durch kontrollierte, schrittweise Verformung.
 
-## Was es bringt
+## Wichtigste Vorteile
 
-### Weniger Gewicht
+### Deutliche Gewichtsreduzierung
 
-Leichtere Bauteile ohne Abstriche bei der Crashperformance, für mehr Reichweite und einen kleineren CO₂-Fußabdruck.
+Ohne Einbußen bei der Crashperformance, für mehr Reichweite und einen geringeren CO₂-Fußabdruck.
 
-### Einstellbare Energieabsorption
+### Abstimmbare, hohe Energieabsorption
 
-Eine kompakte Struktur bietet starken Schutz auf wenig Raum.
+Die kompakte Bauform bietet überlegenen Schutz auf kleinstem Raum.
 
-### Industrielle Fertigung
+### Fertigungskompatibilität
 
-Es wird mit Verfahren hergestellt, die die Industrie bereits nutzt:
+Funktioniert mit industriellen Fertigungsverfahren:
 
 - Stanzen
 - Fügen
@@ -23,11 +23,11 @@ Es wird mit Verfahren hergestellt, die die Industrie bereits nutzt:
 
 ### Kostenneutrale Integration
 
-Es passt ohne Preisaufschlag in bestehende Konstruktionen von Batteriegehäusen.
+Lässt sich nahtlos und ohne Mehrkosten in bestehende Batteriegehäuse-Designs integrieren.
 
-### Freie Werkstoffwahl
+### Flexibilität beim Werkstoff
 
-Es funktioniert mit verschiedenen Werkstoffsystemen:
+Kompatibel mit verschiedenen Werkstoffsystemen:
 
 - Stahl
 - Aluminium
@@ -37,17 +37,13 @@ Es funktioniert mit verschiedenen Werkstoffsystemen:
 ## Technische Daten
 
 - **100-mal steifer** als herkömmliche Werkstoffe
-- **20-mal dissipativer** als heutiger Batterieschutz
-- **30 bis 60 % leichter** als herkömmliche Crashboxen
-- **Kontrollierte, schrittweise Verformung** für eine vorhersagbare Leistung
-- **Ein reproduzierbares Kraftplateau** während des Aufpralls
+- **20-mal dissipativer** als aktuelle Lösungen zum Batterieschutz
+- **30 bis 60 % Gewichtsreduzierung** gegenüber herkömmlichen Crashboxen
+- **Kontrollierte, schrittweise Verformung** für vorhersagbare Leistung
+- **Reproduzierbares Kraftplateau** bei Aufprallereignissen
 
 ## Kommerzielle Validierung
 
-Unser Ziel ist, gemeinsam mit Tier-1-Zulieferern von Batteriegehäusen und den Entwicklungsteams von Automobilherstellern zu prüfen, wie gut unsere Lösung zum Problem passt, die erreichbaren Gewichts- und Kosteneinsparungen zu beziffern und die tragfähigsten Fertigungswege für die Großserie zu ermitteln.
+Unser Ziel ist es, die Passung von Problem und Lösung mit Tier-1-Lieferanten von Batteriegehäusen und den Engineering-Teams von OEMs zu validieren, die erreichbaren Gewichts- und Kostenvorteile zu beziffern und die tragfähigsten Fertigungswege für die Großserienproduktion zu ermitteln.
 
-Das Ergebnis wird zeigen, ob die Technologie ein wirtschaftlich tragfähiger Weg ist, die nächste Generation von Plattformen für Elektrofahrzeuge leichter zu machen.
-
-## Bereit für die Industrie
-
-MetaSafe™ ist von Anfang an für reale Anwendungen im Automobilbau ausgelegt: Es ist skalierbar, hält die Kosten im Rahmen und funktioniert mit der Fertigungsinfrastruktur, die es heute gibt.
+Das Ergebnis wird zeigen, ob die Technologie als wirtschaftlich tragfähige Leichtbaulösung für BEV-Plattformen der nächsten Generation dienen kann.

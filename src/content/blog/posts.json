@@ -12,23 +12,23 @@
 			"assets": ["/assets/blog/hello-tomorrow-deep-tech-pioneer-2026/deep-tech-pioneer.jpg"],
 			"locales": {
 				"en": {
-					"title": "VYTL Works selected as a Hello Tomorrow Deep Tech Pioneer 2026",
-					"description": "Out of more than 4,800 applications from 108 countries, our dissipative metamaterials were chosen as one of the leading deep tech innovations.",
+					"title": "VYTL Works selected as Hello Tomorrow Deep Tech Pioneer 2026",
+					"description": "We’re thrilled to announce that VYTL Works BV has been selected as one of the prestigious Hello Tomorrow Deep Tech Pioneers for 2026!",
 					"coverAlt": "VYTL Works has been selected as a Deep Tech Pioneer, with the Hello Tomorrow badge, on a background of red and teal powder."
 				},
 				"de": {
-					"title": "VYTL Works ist Hello Tomorrow Deep Tech Pioneer 2026",
-					"description": "Aus mehr als 4.800 Bewerbungen aus 108 Ländern wurden unsere dissipativen Metamaterialien als eine der führenden Deep-Tech-Innovationen ausgewählt.",
+					"title": "VYTL Works als Hello Tomorrow Deep Tech Pioneer 2026 ausgewählt",
+					"description": "Wir freuen uns sehr, bekannt zu geben, dass VYTL Works BV als einer der renommierten Hello Tomorrow Deep Tech Pioneers 2026 ausgewählt wurde!",
 					"coverAlt": "VYTL Works wurde als Deep Tech Pioneer ausgewählt, mit dem Abzeichen von Hello Tomorrow, vor einem Hintergrund aus rotem und türkisfarbenem Pulver."
 				},
 				"nl": {
 					"title": "VYTL Works gekozen als Hello Tomorrow Deep Tech Pioneer 2026",
-					"description": "Uit meer dan 4.800 aanmeldingen uit 108 landen zijn onze dissipatieve metamaterialen gekozen als een van de toonaangevende deeptech-innovaties.",
+					"description": "We zijn verheugd te kunnen melden dat VYTL Works BV is gekozen als een van de prestigieuze Hello Tomorrow Deep Tech Pioneers van 2026!",
 					"coverAlt": "VYTL Works is gekozen als Deep Tech Pioneer, met de badge van Hello Tomorrow, op een achtergrond van rood en turquoise poeder."
 				},
 				"fr": {
-					"title": "VYTL Works sélectionnée parmi les Deep Tech Pioneers 2026 de Hello Tomorrow",
-					"description": "Parmi plus de 4 800 candidatures venues de 108 pays, nos métamatériaux dissipatifs ont été retenus comme l’une des grandes innovations deep tech.",
+					"title": "VYTL Works sélectionnée comme Hello Tomorrow Deep Tech Pioneer 2026",
+					"description": "Nous sommes ravis d’annoncer que VYTL Works BV a été sélectionnée parmi les prestigieux Hello Tomorrow Deep Tech Pioneers 2026 !",
 					"coverAlt": "VYTL Works a été sélectionnée comme Deep Tech Pioneer, avec le badge Hello Tomorrow, sur un fond de poudre rouge et turquoise."
 				}
 			}

@@ -1,36 +1,34 @@
-## What a shock absorber needs
+## Revolutionary shock absorption technology
 
-Shock absorption protects objects, structures and people from the damage of a sudden impact. An ideal shock-absorbing material collapses progressively, at a constant deceleration, so it takes in as much of the impact as it can. At the same time it is stiff and strong enough to carry load.
+Shock absorption is a crucial function designed to protect objects, structures, or living organisms from the damaging effects of sudden impacts. An ideal shock-absorbing material is one that exhibits exceptional energy absorption capabilities during such events. It should possess properties such as progressive collapse with a constant deceleration that maximally absorbs impact forces. At the same time, it should exhibit high stiffness and strength to act as a load-bearing structure.
 
-## Stiff or dissipative, until now
+## Breaking traditional trade-offs
 
-The structures the automotive industry uses today, such as crash cans or structures based on arches, are either stiff or dissipative, not both. **MetaSafe™** is both. It is protected by patent WO2025061777A1, was developed in NWO TTW project 17883 with the University of Amsterdam and Tata Steel, and was published in Nature.
+Structures traditionally used in the automotive industry, e.g., crash cans or structures based on arches, are either stiff or dissipative but not both. Our technology, **MetaSafe™** (patent WO2025061777A1, developed in the NWO TTW project 17883 in collaboration with the University of Amsterdam and Tata Steel, and recently featured in Nature), combines high stiffness and high dissipative capacity.
 
-The metamaterial is **100 times stiffer** and up to **20 times more dissipative** than the solutions that shield batteries today.
+The metamaterial is **100 times stiffer** and up to **20 times more dissipative** than current solutions used for shielding batteries.
 
-![Three panels: the metamaterial tube, the tube buckling in sequence under a shock, and a chart of specific energy absorption against relative density](/assets/figures/dissipative-metamaterials-figure.png 'Figure 1. (a) Our dissipative metamaterials. Traditional structures and metamaterials trade stiffness against dissipation. Ours use a particular kind of elastoplastic buckling, so they buckle in a controlled sequence when compressed or struck (b). (c) As a result, they absorb more energy for their weight than any traditional structure, by orders of magnitude.')
+![Three panels: the metamaterial tube, the tube buckling in sequence under a shock, and a chart of specific energy absorption against relative density](/assets/figures/dissipative-metamaterials-figure.png 'Figure 1: (a) Our dissipative metamaterials. In contrast with traditional structures and metamaterials, which have an inherent trade-off between stiffness and dissipation, our dissipative metamaterials exploit a particular occurrence of elastoplastic buckling, which make them buckle in a controlled sequence upon compression or shocks (b). (c) As a result, they exhibit an exceptionally high dissipation to weight ratio, which beats all traditional structures by orders of magnitude.')
 
 ## How it works
 
-Our patented **yield-buckling mechanical metamaterial architecture** combines geometric buckling with material plasticity in a controlled way. Under deformation it holds a stable, repeatable force plateau. Each layer of the metamaterial is designed to buckle exactly when its material starts to yield. This gives:
+The patented **yield-buckling mechanical metamaterial architecture** exploits a controlled interaction between geometric buckling and material plasticity, producing a stable, repeatable force plateau during deformation. Each metamaterial layer is engineered to buckle precisely at the onset of yielding, enabling:
 
 - **Predictable, sequential energy dissipation**
-- **A much shorter stroke** than conventional crash cans need
-- **30 to 60% less component weight** at the same or better crash performance
-- **More driving range** for battery electric vehicles, and a smaller CO₂ footprint
+- **Significantly reduced stroke length requirements** compared to conventional crash cans
+- **30-60% reduction in component weight** while maintaining or improving crash performance
+- **Increased BEV driving range and reduced CO₂ footprint**
 
-## Made at industrial scale
+## Commercial viability
 
-In this feasibility study, we will establish these dissipative metamaterials as a commercially viable solution for a new generation of battery enclosures. Nanoprinted metamaterials reach similar performance, but ours can be produced at large scale, which makes them viable for the automotive sector.
+In this feasibility study, we will establish these dissipative metamaterials as a commercially viable solution for a new generation of battery enclosures. Unlike nanoprinted metamaterials that achieve similar performance, our metamaterials can be produced at large scale, making them viable for the automotive sector.
 
-## Beyond the car
+## Applications beyond automotive
 
-The same metamaterials can serve other sectors:
+Beyond the EV sector, this new generation of dissipative metamaterials holds potential applications in:
 
 - **Aerospace**: lightweight structural protection
 - **Defence**: impact-resistant systems
-- **Personal protective equipment**: helmets, body armour and sports protection
-- **Seismic protection**: safer buildings and infrastructure
-- **Industry**: wherever light, high-performance shock absorption matters
-
-Together, these properties were not possible in one material before.
+- **Personal protective equipment**: advanced helmets, body armor, and sports protection
+- **Seismic protection**: building and infrastructure safety
+- **Industrial applications**: where lightweight, high-performance shock absorption is critical
