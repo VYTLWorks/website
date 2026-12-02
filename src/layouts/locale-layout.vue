@@ -1,6 +1,10 @@
 <template>
 	<a class="skip-link" href="#main">{{ t('common.skipToContent') }}</a>
-	<router-view />
+	<site-nav :reveal-on-scroll="route.meta.revealNavOnScroll === true" />
+	<div class="page" :class="{ 'has-hero': route.meta.revealNavOnScroll }">
+		<router-view />
+	</div>
+	<site-footer />
 </template>
 
 <script setup lang="ts">
@@ -8,6 +12,8 @@ import { useHead } from '@unhead/vue';
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute } from 'vue-router';
+import SiteFooter from '#/components/layout/site-footer.vue';
+import SiteNav from '#/components/layout/site-nav.vue';
 import { useLocale } from '#/composables/use-locale.ts';
 import { LOCALE_TAGS, SUPPORTED_LOCALES } from '#/i18n/locales.ts';
 import { localizePath } from '#/i18n/localized-path.ts';
@@ -36,14 +42,28 @@ useHead({
 
 <style scoped>
 .skip-link {
-	position: absolute;
-	top: -100px;
-	left: 1rem;
+	position: fixed;
+	top: 0.75rem;
+	left: 0.75rem;
 	z-index: 100;
 	padding: 0.5rem 1rem;
+	font-size: var(--text-sm);
+	font-weight: 550;
+	color: var(--text-inverse);
+	background: var(--bg-inverse);
+	transform: translateY(-200%);
 }
 
 .skip-link:focus {
-	top: 1rem;
+	transform: none;
+}
+
+.page {
+	min-height: 70svh;
+	padding-top: var(--nav-height);
+}
+
+.page.has-hero {
+	padding-top: 0;
 }
 </style>

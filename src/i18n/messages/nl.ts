@@ -5,6 +5,21 @@ export const nl: MessageSchema = {
 		siteName: 'VYTL Works',
 		skipToContent: 'Naar de inhoud',
 	},
+	nav: {
+		label: 'Hoofdnavigatie',
+		home: 'VYTL Works startpagina',
+		openMenu: 'Menu openen',
+		closeMenu: 'Menu sluiten',
+		language: 'Taal',
+		darkTheme: 'Donker thema',
+	},
+	footer: {
+		subsidiary: 'VYTL Works BV is een volledige dochteronderneming van MetaMaterial Works BV.',
+		contact: 'Contact',
+		contactBody: 'Vragen van partners, pers en onderzoekers beantwoordt Bernard Ennis, onze CEO.',
+		pages: 'Pagina’s',
+		copyright: '© {year} VYTL Works BV',
+	},
 	home: {
 		headline: 'Wij vangen schokken op, zodat u dat niet hoeft te doen.',
 		subtitle: 'VYTL Works BV is een volledige dochteronderneming van MetaMaterial Works BV.',
