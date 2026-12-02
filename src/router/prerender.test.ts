@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
+import { POSTS } from '#/content/blog.ts';
 import { SUPPORTED_LOCALES } from '#/i18n/locales.ts';
 import {
 	buildSitemap,
 	LOCALIZED_STATIC_PATHS,
+	listLocalizedContentPaths,
 	listPrerenderPaths,
 	SITE_URL,
 } from '#/router/prerender.ts';
@@ -20,10 +22,17 @@ describe('listPrerenderPaths', () => {
 	it('lists every static page under the locale route', () => {
 		const localeRoute = routes.find((route) => route.path.startsWith('/:locale'));
 		const staticChildPaths = (localeRoute?.children ?? [])
+			.filter((child) => !child.redirect)
 			.map((child) => child.path)
 			.filter((path) => !path.includes(':'));
 
 		expect([...staticChildPaths].sort()).toEqual([...LOCALIZED_STATIC_PATHS].sort());
+	});
+});
+
+describe('listLocalizedContentPaths', () => {
+	it('renders every blog post', () => {
+		expect(listLocalizedContentPaths()).toEqual(POSTS.map((post) => `blog/${post.slug}`));
 	});
 });
 

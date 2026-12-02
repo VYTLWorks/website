@@ -2,7 +2,12 @@
 	<a class="skip-link" href="#main">{{ t('common.skipToContent') }}</a>
 	<site-nav :reveal-on-scroll="route.meta.revealNavOnScroll === true" />
 	<div class="page" :class="{ 'has-hero': route.meta.revealNavOnScroll }">
-		<router-view />
+		<router-view v-slot="{ Component }">
+			<!-- Pages that load their text wait for it, so it is part of the prerendered HTML. -->
+			<suspense>
+				<component :is="Component" />
+			</suspense>
+		</router-view>
 	</div>
 	<site-footer />
 </template>

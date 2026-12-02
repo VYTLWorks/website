@@ -4,3 +4,6 @@ vitest
 unhead
 vueuse
 intlify
+prerendered
+noopener
+noreferrer
