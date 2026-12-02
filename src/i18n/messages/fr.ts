@@ -16,7 +16,7 @@ export const fr: MessageSchema = {
 	footer: {
 		subsidiary: 'VYTL Works BV est une filiale à 100 % de MetaMaterial Works BV.',
 		contact: 'Contact',
-		contactBody: 'Partenaires, presse et chercheurs : écrivez à Bernard Ennis, notre CEO.',
+		contactBody: 'Bernard Ennis, cofondateur et CEO',
 		pages: 'Pages',
 		copyright: '© {year} VYTL Works BV',
 	},

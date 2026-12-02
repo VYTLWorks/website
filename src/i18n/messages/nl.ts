@@ -16,7 +16,7 @@ export const nl: MessageSchema = {
 	footer: {
 		subsidiary: 'VYTL Works BV is een volledige dochteronderneming van MetaMaterial Works BV.',
 		contact: 'Contact',
-		contactBody: 'Vragen van partners, pers en onderzoekers beantwoordt Bernard Ennis, onze CEO.',
+		contactBody: 'Bernard Ennis, medeoprichter en CEO',
 		pages: 'Pagina’s',
 		copyright: '© {year} VYTL Works BV',
 	},

@@ -17,7 +17,7 @@ export const de: MessageSchema = {
 		subsidiary:
 			'Die VYTL Works BV ist eine hundertprozentige Tochtergesellschaft der MetaMaterial Works BV.',
 		contact: 'Kontakt',
-		contactBody: 'Fragen von Partnern, Presse und Forschung beantwortet Bernard Ennis, unser CEO.',
+		contactBody: 'Bernard Ennis, Mitgründer und CEO',
 		pages: 'Seiten',
 		copyright: '© {year} VYTL Works BV',
 	},

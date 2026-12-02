@@ -14,7 +14,7 @@ export const en = {
 	footer: {
 		subsidiary: 'VYTL Works BV is a wholly owned subsidiary of MetaMaterial Works BV.',
 		contact: 'Contact',
-		contactBody: 'Partners, press and research questions go to Bernard Ennis, our CEO.',
+		contactBody: 'Bernard Ennis, co-founder and CEO',
 		pages: 'Pages',
 		copyright: '© {year} VYTL Works BV',
 	},
