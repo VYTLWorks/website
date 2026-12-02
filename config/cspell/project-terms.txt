@@ -11,3 +11,6 @@ nanoprinted
 Spyros
 vytl
 helmeta
+Nederlands
+Français
+Deutsch

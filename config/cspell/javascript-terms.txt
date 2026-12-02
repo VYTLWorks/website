@@ -3,3 +3,4 @@ oxlint
 vitest
 unhead
 vueuse
+intlify

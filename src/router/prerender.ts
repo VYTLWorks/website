@@ -1,16 +1,34 @@
+import { SUPPORTED_LOCALES } from '#/i18n/locales.ts';
+
 export const SITE_URL = 'https://vytl.works';
+
+/** Static paths under `/:locale`, without the locale. `''` is the home page. */
+export const LOCALIZED_STATIC_PATHS: readonly string[] = [''];
+
+/** Paths under `/:locale` that are generated from content, such as blog posts. */
+export function listLocalizedContentPaths(): string[] {
+	return [];
+}
 
 /**
  * The paths vite-ssg renders to static HTML. `/404` becomes `404.html`, which GitHub Pages
  * serves for every unknown path.
  */
 export function listPrerenderPaths(): string[] {
-	return ['/', '/404'];
+	const localized = [...LOCALIZED_STATIC_PATHS, ...listLocalizedContentPaths()];
+
+	return [
+		'/',
+		'/404',
+		...SUPPORTED_LOCALES.flatMap((locale) =>
+			localized.map((path) => (path ? `/${locale}/${path}` : `/${locale}`)),
+		),
+	];
 }
 
 export function buildSitemap(paths: string[]): string {
 	const urls = paths
-		.filter((path) => path !== '/404')
+		.filter((path) => path !== '/' && path !== '/404')
 		.map((path) => `\t<url><loc>${SITE_URL}${path}</loc></url>`)
 		.join('\n');
 
