@@ -27,9 +27,84 @@ export const de: MessageSchema = {
 		copyright: '© {year} VYTL Works BV',
 	},
 	home: {
-		headline: 'Wir absorbieren Stöße, damit Sie es nicht müssen.',
+		headline: 'Wir fangen Stöße ab, {promise}',
+		headlinePromise: 'damit Sie es nicht müssen.',
 		subtitle:
-			'Die VYTL Works BV ist eine hundertprozentige Tochtergesellschaft der MetaMaterial Works BV.',
+			'VYTL Works BV ist eine hundertprozentige Tochtergesellschaft der MetaMaterial Works BV.',
+		description:
+			'Unsere Technologie führt eine neue Klasse dissipativer Metamaterialien ein, entwickelt für leichte, hochsichere Strukturbauteile in Batteriegehäusen von Elektrofahrzeugen (BEV).',
+		hero: {
+			figureLabel:
+				'Animation: Die Wand des Gitterrohrs rollt sich zu einer flachen Lage mit um 45° gedrehten quadratischen Löchern ab. Stöße treffen nacheinander das ferne Ende der Lage; jeder Impuls läuft über sie hinweg, faltet die Löcher auf seinem Weg zu roten Winkeln, und hinter ihm öffnen sie sich wieder.',
+		},
+		intro: {
+			title: 'Traditionelle Zielkonflikte überwinden',
+			problem:
+				'Strukturen, die traditionell in der Automobilindustrie eingesetzt werden, etwa Crashboxen oder bogenbasierte Strukturen, sind entweder steif oder dissipativ, aber nicht beides. Unsere Technologie, MetaSafe™, verbindet hohe Steifigkeit mit hoher Dissipationsfähigkeit.',
+			mechanism:
+				'Die patentierte Metamaterial-Architektur mit Fließknicken nutzt ein kontrolliertes Zusammenspiel von geometrischem Knicken und Plastizität des Werkstoffs und erzeugt bei der Verformung ein stabiles, reproduzierbares Kraftplateau. Jede Lage des Metamaterials ist so ausgelegt, dass sie genau zu Beginn des Fließens knickt.',
+			stiffer: '100-mal steifer',
+			dissipative: 'Bis zu 20-mal dissipativer',
+			comparedTo: 'als aktuelle Lösungen zur Abschirmung von Batterien',
+			source:
+				'Patent WO2025061777A1, entwickelt im NWO-TTW-Projekt 17883 in Zusammenarbeit mit der Universität Amsterdam und Tata Steel und kürzlich in Nature vorgestellt.',
+		},
+		chart: {
+			title: 'Spezifische Energieabsorption über der relativen Dichte',
+			body: 'Unsere dissipativen Metamaterialien weisen ein außergewöhnlich hohes Verhältnis von Dissipation zu Gewicht auf, das alle traditionellen Strukturen um Größenordnungen übertrifft. Anders als nanogedruckte Metamaterialien mit ähnlicher Leistung lassen sich unsere Metamaterialien in großem Maßstab herstellen und eignen sich damit für die Automobilindustrie.',
+			summary:
+				'Streudiagramm der spezifischen Energieabsorption über der relativen Dichte. Unsere beiden Metamaterialien liegen oben rechts, zwischen etwa 10 hoch 6,9 und 10 hoch 7,4 Joule pro Kubikmeter, über Metallschäumen, Waben, Tensegrity-Mikrogittern und dem Batteriegehäuseschutz.',
+			legendOurs: 'Unsere Metamaterialien',
+			legendOthers: 'Andere Strukturen',
+			densityAxis: 'Relative Dichte',
+			energyAxis: 'Spezifische Energieabsorption (J/m³)',
+			energyShort: 'Spezifische Energieabsorption',
+			structure: 'Struktur',
+			caption:
+				'Die Werte sind Näherungen: Sie sind aus Abbildung 1c gemessen. Durchschlagmaterialien haben in der Abbildung keine Markierung, daher ist die Mitte ihres Bereichs gezeigt.',
+			showTable: 'Daten als Tabelle anzeigen',
+			hideTable: 'Tabelle ausblenden',
+			tableTitle: 'Die Daten hinter dem Diagramm',
+			series: {
+				sequentialLineModes: 'Sequenzielle Linienmoden',
+				metacrashcan: 'Metacrashcan',
+				ceramicNanolattices: 'Keramische Nanogitter',
+				nickelMicrolattices: 'Nickel-Mikrogitter',
+				nanospinodal: 'Nanospinodal',
+				tensegrity: 'Tensegrity-Mikrogitter',
+				steelMicrolattices: 'Stahl-Mikrogitter',
+				liquidMetal: 'Flüssigmetallgitter',
+				snapThrough: 'Durchschlagmaterialien',
+				honeycombInPlane: 'Waben, in der Ebene',
+				metalFoams: 'Metallschäume',
+				batteryBoxProtection: 'Batteriegehäuseschutz',
+			},
+		},
+		benefits: {
+			title: 'Hauptmerkmale',
+			weight: {
+				title: 'Deutliche Gewichtsreduzierung',
+				body: 'Ohne Einbußen bei der Crashperformance, für mehr Reichweite und einen geringeren CO₂-Fußabdruck.',
+			},
+			absorption: {
+				title: 'Abstimmbare, hohe Energieabsorption',
+				body: 'Die kompakte Bauform bietet überlegenen Schutz auf kleinstem Raum.',
+			},
+			manufacturing: {
+				title: 'Fertigungskompatibilität',
+				body: 'Funktioniert mit industriellen Fertigungsverfahren: Stanzen, Fügen, Strangpressen und additive Fertigung.',
+			},
+			integration: {
+				title: 'Kostenneutrale Integration',
+				body: 'Lässt sich nahtlos und ohne Mehrkosten in bestehende Batteriegehäuse-Designs integrieren.',
+			},
+		},
+		video: {
+			title: 'MetaSafe™ verstehen',
+			body: 'Die Wissenschaft und Technologie hinter den fortschrittlichen Schutzlösungen von MetaSafe™.',
+			download: 'Video herunterladen',
+			play: 'Video abspielen',
+		},
 	},
 	pages: {
 		technology: {

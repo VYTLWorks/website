@@ -26,8 +26,83 @@ export const nl: MessageSchema = {
 		copyright: '© {year} VYTL Works BV',
 	},
 	home: {
-		headline: 'Wij vangen schokken op, zodat u dat niet hoeft te doen.',
+		headline: 'Wij vangen schokken op {promise}',
+		headlinePromise: 'zodat u dat niet hoeft te doen.',
 		subtitle: 'VYTL Works BV is een volledige dochteronderneming van MetaMaterial Works BV.',
+		description:
+			'Onze technologie introduceert een nieuwe klasse dissipatieve metamaterialen, ontworpen voor lichte, zeer veilige constructieve onderdelen in de batterijbehuizingen van elektrische voertuigen (BEV).',
+		hero: {
+			figureLabel:
+				'Animatie: de wand van de roosterbuis rolt zich uit tot een vlakke laag met vierkante gaten die 45° zijn gedraaid. Schokken treffen na elkaar het verre uiteinde van de laag; elke puls trekt eroverheen, vouwt de gaten op zijn weg tot rode punthaken, en achter hem gaan ze weer open.',
+		},
+		intro: {
+			title: 'Traditionele afwegingen doorbreken',
+			problem:
+				'Constructies die traditioneel in de auto-industrie worden gebruikt, zoals crashboxen of constructies op basis van bogen, zijn óf stijf óf dissipatief, maar niet allebei. Onze technologie, MetaSafe™, combineert een hoge stijfheid met een hoog dissipatief vermogen.',
+			mechanism:
+				'De gepatenteerde mechanische metamateriaalarchitectuur met vloeiknik benut een gecontroleerde wisselwerking tussen geometrisch knikken en de plasticiteit van het materiaal, en levert tijdens de vervorming een stabiel, herhaalbaar krachtplateau. Elke laag van het metamateriaal is zo ontworpen dat ze precies knikt op het moment dat het materiaal begint te vloeien.',
+			stiffer: '100 keer stijver',
+			dissipative: 'Tot 20 keer meer dissipatief',
+			comparedTo: 'dan de huidige oplossingen voor de afscherming van batterijen',
+			source:
+				'Octrooi WO2025061777A1, ontwikkeld in NWO-TTW-project 17883 in samenwerking met de Universiteit van Amsterdam en Tata Steel, en onlangs verschenen in Nature.',
+		},
+		chart: {
+			title: 'Specifieke energieabsorptie tegenover relatieve dichtheid',
+			body: 'Onze dissipatieve metamaterialen hebben een uitzonderlijk hoge verhouding tussen dissipatie en gewicht, die alle traditionele constructies met ordes van grootte overtreft. Anders dan nanogeprinte metamaterialen met vergelijkbare prestaties kunnen onze metamaterialen op grote schaal worden geproduceerd, waardoor ze geschikt zijn voor de auto-industrie.',
+			summary:
+				'Spreidingsdiagram van specifieke energieabsorptie tegenover relatieve dichtheid. Onze twee metamaterialen liggen rechtsboven, tussen ongeveer 10 tot de macht 6,9 en 10 tot de macht 7,4 joule per kubieke meter, boven metaalschuimen, honingraten, tensegrity-microroosters en de bescherming van batterijbehuizingen.',
+			legendOurs: 'Onze metamaterialen',
+			legendOthers: 'Andere structuren',
+			densityAxis: 'Relatieve dichtheid',
+			energyAxis: 'Specifieke energieabsorptie (J/m³)',
+			energyShort: 'Specifieke energieabsorptie',
+			structure: 'Structuur',
+			caption:
+				'De waarden zijn bij benadering: ze zijn gemeten in figuur 1c. Doorslagmaterialen hebben in de figuur geen markering, daarom staat het midden van hun gebied in de grafiek.',
+			showTable: 'Toon de gegevens als tabel',
+			hideTable: 'Verberg de tabel',
+			tableTitle: 'De gegevens achter de grafiek',
+			series: {
+				sequentialLineModes: 'Sequentiële lijnmodi',
+				metacrashcan: 'Metacrashcan',
+				ceramicNanolattices: 'Keramische nanoroosters',
+				nickelMicrolattices: 'Nikkel-microroosters',
+				nanospinodal: 'Nanospinodaal',
+				tensegrity: 'Tensegrity-microroosters',
+				steelMicrolattices: 'Stalen microroosters',
+				liquidMetal: 'Roosters van vloeibaar metaal',
+				snapThrough: 'Doorslagmaterialen',
+				honeycombInPlane: 'Honingraat, in het vlak',
+				metalFoams: 'Metaalschuimen',
+				batteryBoxProtection: 'Bescherming van batterijbehuizingen',
+			},
+		},
+		benefits: {
+			title: 'Belangrijkste kenmerken',
+			weight: {
+				title: 'Aanzienlijke gewichtsbesparing',
+				body: 'Zonder in te leveren op crashprestaties, voor een grotere actieradius en een kleinere CO₂-voetafdruk.',
+			},
+			absorption: {
+				title: 'Instelbare, hoge energieabsorptie',
+				body: 'Een compacte vorm biedt superieure bescherming in minimale ruimte.',
+			},
+			manufacturing: {
+				title: 'Geschikt voor industriële productie',
+				body: 'Werkt met industriële productieroutes: stansen, verbinden, extrusie en additieve productie.',
+			},
+			integration: {
+				title: 'Kostenneutrale integratie',
+				body: 'Past naadloos in bestaande ontwerpen van batterijbehuizingen, zonder meerkosten.',
+			},
+		},
+		video: {
+			title: 'MetaSafe™ begrijpen',
+			body: 'De wetenschap en technologie achter de geavanceerde beschermingsoplossingen van MetaSafe™.',
+			download: 'Download de video',
+			play: 'Video afspelen',
+		},
 	},
 	pages: {
 		technology: {
