@@ -5,6 +5,22 @@ export const de: MessageSchema = {
 		siteName: 'VYTL Works',
 		skipToContent: 'Zum Inhalt springen',
 	},
+	nav: {
+		label: 'Hauptnavigation',
+		home: 'VYTL Works Startseite',
+		openMenu: 'Menü öffnen',
+		closeMenu: 'Menü schließen',
+		language: 'Sprache',
+		darkTheme: 'Dunkles Design',
+	},
+	footer: {
+		subsidiary:
+			'Die VYTL Works BV ist eine hundertprozentige Tochtergesellschaft der MetaMaterial Works BV.',
+		contact: 'Kontakt',
+		contactBody: 'Bernard Ennis, Mitgründer und CEO',
+		pages: 'Seiten',
+		copyright: '© {year} VYTL Works BV',
+	},
 	home: {
 		headline: 'Wir absorbieren Stöße, damit Sie es nicht müssen.',
 		subtitle:

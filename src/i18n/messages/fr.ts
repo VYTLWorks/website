@@ -5,6 +5,21 @@ export const fr: MessageSchema = {
 		siteName: 'VYTL Works',
 		skipToContent: 'Aller au contenu',
 	},
+	nav: {
+		label: 'Navigation principale',
+		home: 'Accueil VYTL Works',
+		openMenu: 'Ouvrir le menu',
+		closeMenu: 'Fermer le menu',
+		language: 'Langue',
+		darkTheme: 'Thème sombre',
+	},
+	footer: {
+		subsidiary: 'VYTL Works BV est une filiale à 100 % de MetaMaterial Works BV.',
+		contact: 'Contact',
+		contactBody: 'Bernard Ennis, cofondateur et CEO',
+		pages: 'Pages',
+		copyright: '© {year} VYTL Works BV',
+	},
 	home: {
 		headline: 'Nous absorbons les chocs pour que vous n’ayez pas à le faire.',
 		subtitle: 'VYTL Works BV est une filiale à 100 % de MetaMaterial Works BV.',

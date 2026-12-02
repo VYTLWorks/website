@@ -15,6 +15,7 @@ export const routes: RouteRecordRaw[] = [
 				path: '',
 				name: SiteRoute.HOME,
 				component: () => import('#/pages/home-page.vue'),
+				meta: { revealNavOnScroll: true },
 			},
 			{
 				path: ':pathMatch(.*)*',
