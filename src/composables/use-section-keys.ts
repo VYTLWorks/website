@@ -68,6 +68,8 @@ export function useSectionKeys(container: Readonly<Ref<HTMLElement | null>>): vo
 		const tops = sections
 			.filter((section): section is HTMLElement => section instanceof HTMLElement)
 			.filter((section) => section.offsetHeight > 0)
+			// A sticky or fixed block moves with the scroll, so its top is never a place to stop.
+			.filter((section) => !['sticky', 'fixed'].includes(getComputedStyle(section).position))
 			.map((section) =>
 				Math.max(Math.round(section.getBoundingClientRect().top + window.scrollY - covered), 0),
 			);
