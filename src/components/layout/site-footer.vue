@@ -124,4 +124,24 @@ const currentYear = new Date().getFullYear();
 	font-size: var(--text-xs);
 	color: var(--text-secondary);
 }
+
+/*
+ * On a phone or a tablet the footer is a screen of its own, the largest one the browser shows:
+ * once the page reaches the contact, nothing of the section above is left in view.
+ */
+@media (max-width: 860px) {
+	.site-footer {
+		grid-template-rows: 1fr auto auto;
+		min-height: 100lvh;
+		padding-top: calc(var(--nav-height) + 2rem);
+	}
+
+	.contact {
+		align-self: center;
+	}
+
+	.email {
+		font-size: clamp(1.75rem, 7vw, 2.5rem);
+	}
+}
 </style>
