@@ -20,6 +20,6 @@ import HomeVideo from '#/components/home/home-video.vue';
 const { t } = useI18n();
 
 useHead({
-	meta: [{ name: 'description', content: () => t('home.lead') }],
+	meta: [{ name: 'description', content: () => t('home.description') }],
 });
 </script>

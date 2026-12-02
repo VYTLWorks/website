@@ -8,20 +8,26 @@
 		<canvas ref="canvas" class="sheet" role="img" :aria-label="t('home.hero.figureLabel')" />
 
 		<div class="hero-top">
-			<site-logo />
-			<div class="controls">
-				<locale-switcher />
-				<theme-toggle />
-			</div>
+			<locale-switcher />
+			<theme-toggle />
 		</div>
 
 		<div class="hero-copy">
+			<img
+				class="logo"
+				src="/assets/branding/VYTL_logo_red.png"
+				:alt="t('common.siteName')"
+				width="2215"
+				height="650"
+				decoding="async"
+				fetchpriority="high"
+			/>
 			<i18n-t id="home-title" keypath="home.headline" tag="h1">
-				<template #shocks>
-					<span class="shocks">{{ t('home.headlineShocks') }}</span>
+				<template #promise>
+					<span class="promise">{{ t('home.headlinePromise') }}</span>
 				</template>
 			</i18n-t>
-			<p class="lead">{{ t('home.lead') }}</p>
+			<p class="subtitle">{{ t('home.subtitle') }}</p>
 		</div>
 	</section>
 </template>
@@ -44,7 +50,6 @@ import {
 } from '#/components/home/lattice-sheet-renderer.ts';
 import { SHOCK_INTERVAL, shocksAt } from '#/components/home/lattice-sheet.ts';
 import LocaleSwitcher from '#/components/layout/locale-switcher.vue';
-import SiteLogo from '#/components/layout/site-logo.vue';
 import ThemeToggle from '#/components/layout/theme-toggle.vue';
 
 /** Seconds the tube takes to unroll into the sheet when the page opens. */
@@ -174,7 +179,10 @@ onMounted(() => {
 </script>
 
 <style scoped>
-/* The copy sits in the vertical middle of the first screen; the bar floats above it. */
+/*
+ * The copy sits in the vertical middle of the first screen, under the large logo. The bar, with
+ * its small logo, stays out of view until the visitor scrolls.
+ */
 .home-hero {
 	position: relative;
 	display: flex;
@@ -196,15 +204,10 @@ onMounted(() => {
 	inset: 0 0 auto;
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
+	justify-content: flex-end;
+	gap: 0.5rem;
 	height: var(--nav-height);
 	padding: 0 var(--gutter);
-}
-
-.controls {
-	display: flex;
-	align-items: center;
-	gap: 0.5rem;
 }
 
 .hero-copy {
@@ -214,21 +217,29 @@ onMounted(() => {
 	pointer-events: none;
 }
 
+.logo {
+	display: block;
+	width: clamp(16rem, 52vw, 50rem);
+	max-width: 100%;
+	height: auto;
+	margin-bottom: clamp(1.5rem, 4svh, 2.5rem);
+}
+
 h1 {
-	max-width: 14ch;
-	font-size: clamp(2.5rem, 6vw, 5.5rem);
+	max-width: 18ch;
+	font-size: clamp(2.25rem, 4.6vw, 4.5rem);
 	font-weight: 600;
 	line-height: 0.98;
 	letter-spacing: -0.045em;
 	text-wrap: balance;
 }
 
-/* Red marks the shock everywhere on the site: the pulses in the sheet, and this word. */
-.shocks {
+/* The promise takes the colour of the logo and of the pulses in the sheet. */
+.promise {
 	color: var(--color-primary);
 }
 
-.lead {
+.subtitle {
 	max-width: 40ch;
 	margin-top: 1.5rem;
 	font-size: var(--text-lg);

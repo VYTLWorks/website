@@ -26,28 +26,30 @@ export const fr: MessageSchema = {
 		copyright: '© {year} VYTL Works BV',
 	},
 	home: {
-		headline: 'Nous absorbons les {shocks} pour que vous n’ayez pas à le faire.',
-		headlineShocks: 'chocs',
-		lead: 'MetaSafe™ est une nouvelle classe de métamatériaux dissipatifs : rigides et dissipatifs à la fois, grâce à une déformation séquentielle contrôlée. Nous commençons par les boîtiers de batteries des véhicules électriques.',
+		headline: 'Nous absorbons les chocs {promise}',
+		headlinePromise: 'pour que vous n’ayez pas à le faire.',
+		subtitle: 'VYTL Works BV est une filiale à 100 % de MetaMaterial Works BV.',
+		description:
+			'Notre technologie introduit une nouvelle classe de métamatériaux dissipatifs conçus pour des composants structurels légers et très sûrs dans les boîtiers de batteries des véhicules électriques (BEV).',
 		hero: {
 			figureLabel:
 				'Animation : la paroi du tube en treillis se déroule en une nappe plane percée de trous carrés tournés de 45°. Des chocs frappent l’extrémité lointaine de la nappe l’un après l’autre ; chaque impulsion la traverse, replie en chevrons rouges les trous qu’elle croise, et ils se rouvrent derrière elle.',
 		},
 		intro: {
-			title: 'Rigide et dissipatif, dans une seule structure.',
+			title: 'Dépasser les compromis traditionnels',
 			problem:
-				'Les structures qu’utilise aujourd’hui l’industrie automobile, comme les absorbeurs de chocs ou les structures en arches, sont soit rigides, soit dissipatives, mais pas les deux. MetaSafe™ est les deux.',
+				'Les structures traditionnellement utilisées dans l’industrie automobile, par exemple les absorbeurs de chocs ou les structures en arches, sont soit rigides, soit dissipatives, mais pas les deux. Notre technologie, MetaSafe™, associe une grande rigidité à une grande capacité de dissipation.',
 			mechanism:
-				'Chaque couche du métamatériau est conçue pour flamber au moment précis où son matériau commence à plastifier. Il flambe dans un ordre contrôlé et maintient un plateau de force stable et reproductible : il lui faut ainsi une course bien plus courte qu’aux absorbeurs de chocs classiques.',
+				'L’architecture brevetée de métamatériau mécanique à flambement plastique exploite une interaction contrôlée entre le flambement géométrique et la plasticité du matériau, et produit un plateau de force stable et reproductible pendant la déformation. Chaque couche du métamatériau est conçue pour flamber précisément au début de la plastification.',
 			stiffer: '100 fois plus rigide',
 			dissipative: 'Jusqu’à 20 fois plus dissipatif',
-			comparedTo: 'que les structures qui protègent les batteries aujourd’hui',
+			comparedTo: 'que les solutions actuelles de protection des batteries',
 			source:
-				'Brevet WO2025061777A1. Développé avec l’Université d’Amsterdam et Tata Steel dans le projet NWO TTW 17883, et publié dans Nature.',
+				'Brevet WO2025061777A1, développé dans le cadre du projet NWO TTW 17883 en collaboration avec l’Université d’Amsterdam et Tata Steel, et récemment présenté dans Nature.',
 		},
 		chart: {
 			title: 'Absorption d’énergie spécifique en fonction de la densité relative',
-			body: 'Chaque point est une structure de la figure 1c. Plus le point est haut, plus l’énergie absorbée par mètre cube est grande. Nos métamatériaux dissipatifs, en rouge, se situent en haut. Les métamatériaux nano-imprimés atteignent des performances comparables, mais les nôtres peuvent être produits à grande échelle.',
+			body: 'Nos métamatériaux dissipatifs présentent un rapport entre dissipation et poids exceptionnellement élevé, qui surpasse toutes les structures traditionnelles de plusieurs ordres de grandeur. Contrairement aux métamatériaux nano-imprimés aux performances similaires, les nôtres peuvent être produits à grande échelle, ce qui les rend viables pour le secteur automobile.',
 			summary:
 				'Nuage de points de l’absorption d’énergie spécifique en fonction de la densité relative. Nos deux métamatériaux se situent en haut à droite, entre environ 10 puissance 6,9 et 10 puissance 7,4 joules par mètre cube, au-dessus des mousses métalliques, des nids d’abeilles, des microtreillis de tenségrité et de la protection de boîtier de batterie.',
 			legendOurs: 'Nos métamatériaux',
@@ -77,27 +79,27 @@ export const fr: MessageSchema = {
 			},
 		},
 		benefits: {
-			title: 'Conçu pour les boîtiers de batteries',
+			title: 'Caractéristiques clés',
 			weight: {
-				title: 'Des pièces plus légères',
-				body: '30 à 60 % de masse en moins par pièce, pour des performances de crash égales ou meilleures : plus d’autonomie et moins de CO₂.',
+				title: 'Réduction de poids significative',
+				body: 'Sans compromis sur les performances en crash, pour une autonomie accrue et une empreinte CO₂ réduite.',
 			},
 			absorption: {
-				title: 'Une absorption d’énergie réglable',
-				body: 'Une structure compacte offre une protection élevée dans peu d’espace.',
+				title: 'Absorption d’énergie élevée et ajustable',
+				body: 'Un format compact offre une protection supérieure dans un espace minimal.',
 			},
 			manufacturing: {
-				title: 'Une fabrication industrielle',
-				body: 'Fabriqué par emboutissage, assemblage, extrusion ou fabrication additive, en acier, aluminium, polymères ou composites.',
+				title: 'Compatibilité industrielle',
+				body: 'Compatible avec les procédés de fabrication industriels : emboutissage, assemblage, extrusion et fabrication additive.',
 			},
 			integration: {
-				title: 'Une intégration sans surcoût',
-				body: 'S’intègre aux boîtiers de batteries existants sans supplément de prix.',
+				title: 'Intégration sans surcoût',
+				body: 'S’intègre parfaitement aux boîtiers de batteries existants, sans surcoût.',
 			},
 		},
 		video: {
 			title: 'Comprendre MetaSafe™',
-			body: 'La science et la technologie derrière la protection qu’offre MetaSafe™.',
+			body: 'La science et la technologie derrière les solutions de protection avancées de MetaSafe™.',
 			download: 'Télécharger la vidéo',
 			play: 'Lire la vidéo',
 		},
