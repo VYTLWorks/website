@@ -1,6 +1,12 @@
 <template>
 	<main id="main">
-		<h1>We absorb shocks so you don't have to.</h1>
-		<p>VYTL Works BV is a wholly owned subsidiary of MetaMaterial Works BV.</p>
+		<h1>{{ t('home.headline') }}</h1>
+		<p>{{ t('home.subtitle') }}</p>
 	</main>
 </template>
+
+<script setup lang="ts">
+import { useI18n } from 'vue-i18n';
+
+const { t } = useI18n();
+</script>

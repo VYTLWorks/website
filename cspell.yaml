@@ -35,3 +35,15 @@ languageSettings:
 
 import:
   - '@cspell/dict-vue/cspell-ext.json'
+  - '@cspell/dict-de-de/cspell-ext.json'
+  - '@cspell/dict-nl-nl/cspell-ext.json'
+  - '@cspell/dict-fr-fr/cspell-ext.json'
+
+# Translated copy is checked against its own language, plus English for product names.
+overrides:
+  - filename: ['**/messages/de.ts', '**/de.md']
+    language: en-gb,de-de
+  - filename: ['**/messages/nl.ts', '**/nl.md']
+    language: en-gb,nl-nl
+  - filename: ['**/messages/fr.ts', '**/fr.md']
+    language: en-gb,fr-fr

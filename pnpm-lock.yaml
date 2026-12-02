@@ -34,6 +34,15 @@ importers:
         specifier: ^5.6.0
         version: 5.6.0(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.4.0)(esbuild@0.28.2)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
     devDependencies:
+      '@cspell/dict-de-de':
+        specifier: ^4.1.4
+        version: 4.1.4
+      '@cspell/dict-fr-fr':
+        specifier: ^2.3.2
+        version: 2.3.2
+      '@cspell/dict-nl-nl':
+        specifier: ^2.4.2
+        version: 2.4.2
       '@cspell/dict-vue':
         specifier: ^3.0.5
         version: 3.0.5
@@ -196,6 +205,9 @@ packages:
   '@cspell/dict-data-science@2.0.16':
     resolution: {integrity: sha512-M72mxv5asuAnORurz4iXRJ+Tw9XBq6eu7D2Ne7biP0Z1RciKGNxXWu9JycA/KlVvK1hAlKj/fANlXhuEWpXKFg==}
 
+  '@cspell/dict-de-de@4.1.4':
+    resolution: {integrity: sha512-ArZSaEppopoDYfCrk6FoZXOdIgFDRiQTbXeVv7/oom25+WpRqBtVNJWeoChbw+4PZVj/st5ERA6+WZNSwuaNqQ==}
+
   '@cspell/dict-django@4.1.7':
     resolution: {integrity: sha512-94LIxiF/StBTxDkmBhi1eoOX9D/B7gk6pabBvIZFh0gmREAU6ESqU2Wv/RfGARdueMQMPfOJka+vbtL4yKv0oA==}
 
@@ -225,6 +237,9 @@ packages:
 
   '@cspell/dict-fonts@4.0.6':
     resolution: {integrity: sha512-aR/0csY01dNb0A1tw/UmN9rKgHruUxsYsvXu6YlSBJFu60s26SKr/k1o4LavpHTQ+lznlYMqAvuxGkE4Flliqw==}
+
+  '@cspell/dict-fr-fr@2.3.2':
+    resolution: {integrity: sha512-cPNjlavSiMfH/bB/Zl5GEF+94s6C77mdvghvVsclco1Ly0VWN3EpH5L9EE3bDGLDpE7m9EnYfRs8TOfZugGrUg==}
 
   '@cspell/dict-fsharp@1.1.1':
     resolution: {integrity: sha512-imhs0u87wEA4/cYjgzS0tAyaJpwG7vwtC8UyMFbwpmtw+/bgss+osNfyqhYRyS/ehVCWL17Ewx2UPkexjKyaBA==}
@@ -287,6 +302,9 @@ packages:
 
   '@cspell/dict-monkeyc@1.1.2':
     resolution: {integrity: sha512-4VzwdSUVqyUVmAKAzMkVwVa7AkvSi1l1OHdQr58MWq4VR4NQDO8sVQSibd2PMxruXTkxJt9UwVQVHgaaVTiV1Q==}
+
+  '@cspell/dict-nl-nl@2.4.2':
+    resolution: {integrity: sha512-HkxSItJibsBB2N+YAP6V+RaC40yp8D2tLaI111NjQWxXV0MoecXBn/xK6DJqEsN+Ok3kB2dDK3EKdgjkK2gasQ==}
 
   '@cspell/dict-node@5.0.9':
     resolution: {integrity: sha512-hO+ga+uYZ/WA4OtiMEyKt5rDUlUyu3nXMf8KVEeqq2msYvAPdldKBGH7lGONg6R/rPhv53Rb+0Y1SLdoK1+7wQ==}
@@ -2213,6 +2231,8 @@ snapshots:
 
   '@cspell/dict-data-science@2.0.16': {}
 
+  '@cspell/dict-de-de@4.1.4': {}
+
   '@cspell/dict-django@4.1.7': {}
 
   '@cspell/dict-docker@1.1.17': {}
@@ -2232,6 +2252,8 @@ snapshots:
   '@cspell/dict-flutter@1.1.1': {}
 
   '@cspell/dict-fonts@4.0.6': {}
+
+  '@cspell/dict-fr-fr@2.3.2': {}
 
   '@cspell/dict-fsharp@1.1.1': {}
 
@@ -2275,6 +2297,8 @@ snapshots:
       '@cspell/dict-typescript': 3.2.3
 
   '@cspell/dict-monkeyc@1.1.2': {}
+
+  '@cspell/dict-nl-nl@2.4.2': {}
 
   '@cspell/dict-node@5.0.9': {}
 
