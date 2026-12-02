@@ -27,9 +27,81 @@ export const de: MessageSchema = {
 		copyright: '© {year} VYTL Works BV',
 	},
 	home: {
-		headline: 'Wir absorbieren Stöße, damit Sie es nicht müssen.',
-		subtitle:
-			'Die VYTL Works BV ist eine hundertprozentige Tochtergesellschaft der MetaMaterial Works BV.',
+		headline: 'Wir fangen {shocks} ab, damit Sie es nicht müssen.',
+		headlineShocks: 'Stöße',
+		lead: 'MetaSafe™ ist eine neue Klasse dissipativer Metamaterialien: steif und dissipativ zugleich, durch kontrollierte, schrittweise Verformung. Wir beginnen mit den Batteriegehäusen von Elektrofahrzeugen.',
+		hero: {
+			figureLabel:
+				'Animation: Die Wand des Gitterrohrs rollt sich zu einer flachen Lage mit um 45° gedrehten quadratischen Löchern ab. Stöße treffen nacheinander das ferne Ende der Lage; jeder Impuls läuft über sie hinweg, faltet die Löcher auf seinem Weg zu roten Winkeln, und hinter ihm öffnen sie sich wieder.',
+		},
+		intro: {
+			title: 'Steif und dissipativ in einer Struktur.',
+			problem:
+				'Die Strukturen, die die Automobilindustrie heute einsetzt, etwa Crashboxen oder bogenbasierte Strukturen, sind entweder steif oder dissipativ, nicht beides. MetaSafe™ ist beides.',
+			mechanism:
+				'Jede Lage des Metamaterials ist so ausgelegt, dass sie genau dann knickt, wenn ihr Werkstoff zu fließen beginnt. Es knickt in einer kontrollierten Abfolge und hält ein stabiles, reproduzierbares Kraftplateau. So braucht es einen deutlich kürzeren Deformationsweg als herkömmliche Crashboxen.',
+			stiffer: '100-mal steifer',
+			dissipative: 'Bis zu 20-mal dissipativer',
+			comparedTo: 'als die Strukturen, die Batterien heute schützen',
+			source:
+				'Patent WO2025061777A1. Entwickelt mit der Universität Amsterdam und Tata Steel im NWO-TTW-Projekt 17883 und in Nature veröffentlicht.',
+		},
+		chart: {
+			title: 'Spezifische Energieabsorption über der relativen Dichte',
+			body: 'Jeder Punkt ist eine Struktur aus Abbildung 1c. Je höher, desto mehr Energie pro Kubikmeter wird absorbiert. Unsere dissipativen Metamaterialien, in Rot, liegen weit oben. Nanogedruckte Metamaterialien erreichen eine ähnliche Leistung, unsere lassen sich jedoch in großen Stückzahlen herstellen.',
+			summary:
+				'Streudiagramm der spezifischen Energieabsorption über der relativen Dichte. Unsere beiden Metamaterialien liegen oben rechts, zwischen etwa 10 hoch 6,9 und 10 hoch 7,4 Joule pro Kubikmeter, über Metallschäumen, Waben, Tensegrity-Mikrogittern und dem Batteriegehäuseschutz.',
+			legendOurs: 'Unsere Metamaterialien',
+			legendOthers: 'Andere Strukturen',
+			densityAxis: 'Relative Dichte',
+			energyAxis: 'Spezifische Energieabsorption (J/m³)',
+			energyShort: 'Spezifische Energieabsorption',
+			structure: 'Struktur',
+			caption:
+				'Die Werte sind Näherungen: Sie sind aus Abbildung 1c gemessen. Durchschlagmaterialien haben in der Abbildung keine Markierung, daher ist die Mitte ihres Bereichs gezeigt.',
+			showTable: 'Daten als Tabelle anzeigen',
+			hideTable: 'Tabelle ausblenden',
+			tableTitle: 'Die Daten hinter dem Diagramm',
+			series: {
+				sequentialLineModes: 'Sequenzielle Linienmoden',
+				metacrashcan: 'Metacrashcan',
+				ceramicNanolattices: 'Keramische Nanogitter',
+				nickelMicrolattices: 'Nickel-Mikrogitter',
+				nanospinodal: 'Nanospinodal',
+				tensegrity: 'Tensegrity-Mikrogitter',
+				steelMicrolattices: 'Stahl-Mikrogitter',
+				liquidMetal: 'Flüssigmetallgitter',
+				snapThrough: 'Durchschlagmaterialien',
+				honeycombInPlane: 'Waben, in der Ebene',
+				metalFoams: 'Metallschäume',
+				batteryBoxProtection: 'Batteriegehäuseschutz',
+			},
+		},
+		benefits: {
+			title: 'Gemacht für Batteriegehäuse',
+			weight: {
+				title: 'Leichtere Bauteile',
+				body: '30 bis 60 % weniger Bauteilgewicht bei gleicher oder besserer Crashleistung, für mehr Reichweite und weniger CO₂.',
+			},
+			absorption: {
+				title: 'Einstellbare Energieabsorption',
+				body: 'Eine kompakte Struktur bietet starken Schutz auf wenig Raum.',
+			},
+			manufacturing: {
+				title: 'Industrielle Fertigung',
+				body: 'Hergestellt durch Stanzen, Fügen, Strangpressen oder additive Fertigung, aus Stahl, Aluminium, Polymeren oder Verbundwerkstoffen.',
+			},
+			integration: {
+				title: 'Kostenneutrale Integration',
+				body: 'Passt ohne Aufpreis in bestehende Batteriegehäuse-Konstruktionen.',
+			},
+		},
+		video: {
+			title: 'MetaSafe™ verstehen',
+			body: 'Die Wissenschaft und Technik hinter dem Schutz, den MetaSafe™ bietet.',
+			download: 'Video herunterladen',
+			play: 'Video abspielen',
+		},
 	},
 	pages: {
 		technology: {

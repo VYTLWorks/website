@@ -26,8 +26,81 @@ export const fr: MessageSchema = {
 		copyright: '© {year} VYTL Works BV',
 	},
 	home: {
-		headline: 'Nous absorbons les chocs pour que vous n’ayez pas à le faire.',
-		subtitle: 'VYTL Works BV est une filiale à 100 % de MetaMaterial Works BV.',
+		headline: 'Nous absorbons les {shocks} pour que vous n’ayez pas à le faire.',
+		headlineShocks: 'chocs',
+		lead: 'MetaSafe™ est une nouvelle classe de métamatériaux dissipatifs : rigides et dissipatifs à la fois, grâce à une déformation séquentielle contrôlée. Nous commençons par les boîtiers de batteries des véhicules électriques.',
+		hero: {
+			figureLabel:
+				'Animation : la paroi du tube en treillis se déroule en une nappe plane percée de trous carrés tournés de 45°. Des chocs frappent l’extrémité lointaine de la nappe l’un après l’autre ; chaque impulsion la traverse, replie en chevrons rouges les trous qu’elle croise, et ils se rouvrent derrière elle.',
+		},
+		intro: {
+			title: 'Rigide et dissipatif, dans une seule structure.',
+			problem:
+				'Les structures qu’utilise aujourd’hui l’industrie automobile, comme les absorbeurs de chocs ou les structures en arches, sont soit rigides, soit dissipatives, mais pas les deux. MetaSafe™ est les deux.',
+			mechanism:
+				'Chaque couche du métamatériau est conçue pour flamber au moment précis où son matériau commence à plastifier. Il flambe dans un ordre contrôlé et maintient un plateau de force stable et reproductible : il lui faut ainsi une course bien plus courte qu’aux absorbeurs de chocs classiques.',
+			stiffer: '100 fois plus rigide',
+			dissipative: 'Jusqu’à 20 fois plus dissipatif',
+			comparedTo: 'que les structures qui protègent les batteries aujourd’hui',
+			source:
+				'Brevet WO2025061777A1. Développé avec l’Université d’Amsterdam et Tata Steel dans le projet NWO TTW 17883, et publié dans Nature.',
+		},
+		chart: {
+			title: 'Absorption d’énergie spécifique en fonction de la densité relative',
+			body: 'Chaque point est une structure de la figure 1c. Plus le point est haut, plus l’énergie absorbée par mètre cube est grande. Nos métamatériaux dissipatifs, en rouge, se situent en haut. Les métamatériaux nano-imprimés atteignent des performances comparables, mais les nôtres peuvent être produits à grande échelle.',
+			summary:
+				'Nuage de points de l’absorption d’énergie spécifique en fonction de la densité relative. Nos deux métamatériaux se situent en haut à droite, entre environ 10 puissance 6,9 et 10 puissance 7,4 joules par mètre cube, au-dessus des mousses métalliques, des nids d’abeilles, des microtreillis de tenségrité et de la protection de boîtier de batterie.',
+			legendOurs: 'Nos métamatériaux',
+			legendOthers: 'Autres structures',
+			densityAxis: 'Densité relative',
+			energyAxis: 'Absorption d’énergie spécifique (J/m³)',
+			energyShort: 'Absorption d’énergie spécifique',
+			structure: 'Structure',
+			caption:
+				'Les valeurs sont approximatives : elles sont mesurées sur la figure 1c. Les matériaux à claquage n’ont pas de marqueur sur la figure : le centre de leur zone est indiqué.',
+			showTable: 'Afficher les données sous forme de tableau',
+			hideTable: 'Masquer le tableau',
+			tableTitle: 'Les données du graphique',
+			series: {
+				sequentialLineModes: 'Modes linéaires séquentiels',
+				metacrashcan: 'Metacrashcan',
+				ceramicNanolattices: 'Nanotreillis céramiques',
+				nickelMicrolattices: 'Microtreillis en nickel',
+				nanospinodal: 'Nanospinodal',
+				tensegrity: 'Microtreillis de tenségrité',
+				steelMicrolattices: 'Microtreillis en acier',
+				liquidMetal: 'Treillis en métal liquide',
+				snapThrough: 'Matériaux à claquage',
+				honeycombInPlane: 'Nid d’abeilles, dans le plan',
+				metalFoams: 'Mousses métalliques',
+				batteryBoxProtection: 'Protection de boîtier de batterie',
+			},
+		},
+		benefits: {
+			title: 'Conçu pour les boîtiers de batteries',
+			weight: {
+				title: 'Des pièces plus légères',
+				body: '30 à 60 % de masse en moins par pièce, pour des performances de crash égales ou meilleures : plus d’autonomie et moins de CO₂.',
+			},
+			absorption: {
+				title: 'Une absorption d’énergie réglable',
+				body: 'Une structure compacte offre une protection élevée dans peu d’espace.',
+			},
+			manufacturing: {
+				title: 'Une fabrication industrielle',
+				body: 'Fabriqué par emboutissage, assemblage, extrusion ou fabrication additive, en acier, aluminium, polymères ou composites.',
+			},
+			integration: {
+				title: 'Une intégration sans surcoût',
+				body: 'S’intègre aux boîtiers de batteries existants sans supplément de prix.',
+			},
+		},
+		video: {
+			title: 'Comprendre MetaSafe™',
+			body: 'La science et la technologie derrière la protection qu’offre MetaSafe™.',
+			download: 'Télécharger la vidéo',
+			play: 'Lire la vidéo',
+		},
 	},
 	pages: {
 		technology: {
