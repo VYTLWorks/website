@@ -1,3 +1,5 @@
 oxfmt
 oxlint
-vitepress
+vitest
+unhead
+vueuse

@@ -9,10 +9,8 @@ coverage
 
 # Typescript
 
-# Vitepress
+# Build output
 docs
-.vitepress/dist
-.vitepress/cache
 
 # Cspell
-.cspellcache
+.cspellcache.vite-ssg-temp

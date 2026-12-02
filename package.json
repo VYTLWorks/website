@@ -13,32 +13,55 @@
 		"url": "https://github.com/vytlworks/website.git"
 	},
 	"type": "module",
+	"imports": {
+		"#/*": "./src/*"
+	},
 	"scripts": {
-		"news:new": "npx tsx scripts/new-news.ts",
-		"generate:news": "npx tsx scripts/generate-news.ts",
-		"docs:build": "vitepress build",
-		"docs:build:analyze": "vitepress build --analyze",
-		"docs:dev": "vitepress dev",
-		"docs:preview": "vitepress preview",
+		"dev": "vite",
+		"build": "vue-tsc --build && vite-ssg build",
+		"preview": "vite preview",
+		"type-check": "vue-tsc --build",
+		"test": "vitest run",
 		"fmt": "oxfmt",
 		"fmt:check": "oxfmt --check",
 		"lint": "oxlint",
 		"lint:fix": "oxlint --fix",
-		"lint:spell": "cspell --config ./cspell.yaml \"**/*.{ts,md,json,vue}\" --verbose",
+		"lint:spell": "cspell --config ./cspell.yaml \"**/*.{ts,md,json,vue}\" --no-progress",
+		"check": "pnpm fmt:check && pnpm lint && pnpm lint:spell && pnpm type-check && pnpm test && pnpm build",
 		"prepare": "husky"
+	},
+	"dependencies": {
+		"@fontsource-variable/inter": "^5.3.0",
+		"@unhead/vue": "^3.5.5",
+		"@vueuse/core": "^15.1.0",
+		"vue": "^3.5.46",
+		"vue-i18n": "^11.4.25",
+		"vue-router": "^5.6.0"
 	},
 	"devDependencies": {
 		"@cspell/dict-vue": "^3.0.5",
 		"@tsconfig/node24": "^24.0.5",
+		"@types/jsdom": "^30.0.0",
+		"@types/markdown-it": "^14.2.0",
 		"@types/node": "^26.4.0",
+		"@vitejs/plugin-vue": "^6.1.1",
+		"@vue/test-utils": "^2.6.0",
+		"@vue/tsconfig": "^0.9.1",
 		"cspell": "^10.3.6",
 		"husky": "^9.1.7",
+		"jsdom": "^31.0.1",
+		"markdown-it": "^15.0.3",
 		"oxfmt": "^0.72.0",
 		"oxlint": "^1.90.0",
 		"tsx": "^4.23.15",
 		"typescript": "^6.0.3",
-		"vitepress": "2.0.0-alpha.20",
-		"vue": "^3.5.44"
+		"vite": "^8.4.1",
+		"vite-ssg": "^29.0.0",
+		"vitest": "^5.1.2",
+		"vue-tsc": "^3.3.14"
+	},
+	"engines": {
+		"node": ">=24"
 	},
 	"packageManager": "pnpm@10.33.0+sha512.10568bb4a6afb58c9eb3630da90cc9516417abebd3fabbe6739f0ae795728da1491e9db5a544c76ad8eb7570f5c4bb3d6c637b2cb41bfdcdb47fa823c8649319"
 }
