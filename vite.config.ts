@@ -1,0 +1,32 @@
+import { writeFileSync } from 'node:fs';
+import vue from '@vitejs/plugin-vue';
+import type { ViteSSGOptions } from 'vite-ssg';
+import { defineConfig } from 'vitest/config';
+import { buildSitemap, listPrerenderPaths } from '#/router/prerender.ts';
+
+const outDir = 'dist';
+
+const ssgOptions: ViteSSGOptions = {
+	dirStyle: 'flat',
+	formatting: 'none',
+	script: 'async',
+	includedRoutes(): string[] {
+		return listPrerenderPaths();
+	},
+	onFinished(): void {
+		writeFileSync(`${outDir}/sitemap.xml`, buildSitemap(listPrerenderPaths()));
+	},
+};
+
+// https://vite.dev/config/
+export default defineConfig({
+	plugins: [vue()],
+	build: {
+		outDir,
+	},
+	ssgOptions,
+	test: {
+		environment: 'jsdom',
+		include: ['src/**/*.test.ts', 'scripts/**/*.test.ts'],
+	},
+});

@@ -9,7 +9,6 @@ ignorePaths:
   - '.vscode/**'
   - '**/dist/**'
   - '**/build/**'
-  - '**/.vitepress/**'
   - '**/pnpm-lock.yaml'
   - '**/node_modules/**'
   - '**/config/cspell/**'
