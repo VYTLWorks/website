@@ -47,3 +47,6 @@ overrides:
     language: en-gb,nl-nl
   - filename: ['**/messages/fr.ts', '**/fr.md']
     language: en-gb,fr-fr
+  # Files that hold every locale side by side.
+  - filename: ['**/content/blog/posts.json', '**/shared/format-date.test.ts']
+    language: en-gb,de-de,nl-nl,fr-fr
