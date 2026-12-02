@@ -75,6 +75,7 @@ Markdown is rendered to HTML at build time, so the browser loads no Markdown par
    ```json
    {
    	"slug": "<slug>",
+   	"legacySlugs": [],
    	"date": "2026-02-27",
    	"cover": { "src": "/assets/blog/<slug>/cover.jpg", "width": 1200, "height": 1200 },
    	"assets": ["/assets/blog/<slug>/cover.jpg"],
@@ -84,7 +85,7 @@ Markdown is rendered to HTML at build time, so the browser loads no Markdown par
    }
    ```
 
-   Give `locales` an entry for every locale. A post moved from the previous site lists its old addresses in `legacySlugs`, so `/<locale>/news/<old-slug>` still reaches it.
+   Give `locales` an entry for every locale. `legacySlugs` stays empty for a new post. A post moved from the previous site lists its old slugs there, so `/<locale>/news/<old-slug>` still reaches it.
 
 4. Run `pnpm check`. The tests fail when a locale's Markdown or text is missing, when a slug is repeated, when a date is not a date, or when the Markdown uses an image that is not in `assets` or not in `public/`.
 
