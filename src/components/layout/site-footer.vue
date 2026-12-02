@@ -17,7 +17,7 @@
 				</ul>
 			</nav>
 			<div class="controls">
-				<locale-switcher />
+				<locale-switcher placement="up" />
 				<theme-toggle />
 			</div>
 		</div>

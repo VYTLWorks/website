@@ -8,9 +8,16 @@
 		@click="toggleTheme()"
 	>
 		<span class="visually-hidden">{{ t('nav.darkTheme') }}</span>
-		<span class="track" aria-hidden="true">
-			<span class="thumb" />
-		</span>
+		<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+			<!-- The sun shows in the dark theme, the moon in the light one. -->
+			<g class="sun">
+				<circle cx="12" cy="12" r="4" />
+				<path
+					d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"
+				/>
+			</g>
+			<path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
+		</svg>
 	</button>
 </template>
 
@@ -24,37 +31,61 @@ const { isDark, toggleTheme } = useTheme();
 
 <style scoped>
 .theme-toggle {
-	display: inline-flex;
-	align-items: center;
-	padding: 0.5rem 0.25rem;
-	color: inherit;
+	display: inline-grid;
+	place-items: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	padding: 0;
+	color: var(--text-secondary);
 	background: none;
 	border: 0;
+	border-radius: 999px;
 	cursor: pointer;
+	transition: color 150ms ease;
 }
 
-.track {
-	position: relative;
-	width: 2.25rem;
-	height: 1.25rem;
-	border: 1px solid var(--border-strong);
-	border-radius: 999px;
-	transition: border-color var(--duration-theme) ease;
+.theme-toggle:hover {
+	color: var(--text-primary);
 }
 
-.thumb {
-	position: absolute;
-	top: 50%;
-	left: 0.2rem;
-	width: 0.75rem;
-	height: 0.75rem;
-	background: currentColor;
-	border-radius: 999px;
-	transform: translateY(-50%);
-	transition: transform 300ms var(--ease-out);
+.icon {
+	width: 1.125rem;
+	height: 1.125rem;
+	overflow: visible;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.5;
+	stroke-linecap: round;
+	stroke-linejoin: round;
 }
 
-.theme-toggle[aria-checked='true'] .thumb {
-	transform: translate(1rem, -50%);
+.sun,
+.moon {
+	transform-origin: 12px 12px;
+	transition:
+		opacity 250ms ease,
+		transform 450ms var(--ease-out);
+}
+
+.sun {
+	opacity: 0;
+	transform: rotate(-90deg) scale(0.6);
+}
+
+.theme-toggle[aria-checked='true'] .sun {
+	opacity: 1;
+	transform: none;
+}
+
+.theme-toggle[aria-checked='true'] .moon {
+	opacity: 0;
+	transform: rotate(90deg) scale(0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.sun,
+	.moon {
+		transition: opacity 150ms ease;
+	}
 }
 </style>
